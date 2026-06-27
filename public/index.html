@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌸 Sakura Bot — Admin Panel</title>
+<style>
+  :root {
+    --bg: #0f0f1a; --card: #1a1a2e; --card2: #16213e; --border: #2a2a4a;
+    --accent: #e94560; --accent2: #ff6b8a; --sakura: #ffb7c5; --sakura2: #ff8fa3;
+    --text: #e0e0e0; --text2: #a0a0b0; --text3: #707080;
+    --success: #4ecca3; --warn: #ffc857; --danger: #e94560; --info: #4ea8de;
+    --radius: 12px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; line-height: 1.6; }
+
+  .header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border-bottom: 2px solid var(--sakura); padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; gap: 12px; flex-wrap: wrap; }
+  .header h1 { font-size: 1.4rem; background: linear-gradient(90deg, var(--sakura), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .header-right { display: flex; align-items: center; gap: 12px; }
+  .status-badge { padding: 6px 16px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; white-space: nowrap; }
+  .status-badge.online { background: rgba(78,204,163,0.15); color: var(--success); border: 1px solid var(--success); }
+  .status-badge.offline { background: rgba(233,69,96,0.15); color: var(--danger); border: 1px solid var(--danger); }
+  .status-badge.connecting { background: rgba(255,200,87,0.15); color: var(--warn); border: 1px solid var(--warn); animation: pulse-border 2s infinite; }
+  @keyframes pulse-border { 0%,100%{opacity:1}50%{opacity:0.6} }
+
+  .container { max-width: 1100px; margin: 0 auto; padding: 24px 20px; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
+  .tab-btn { padding: 10px 20px; border: 1px solid var(--border); background: var(--card); color: var(--text2); border-radius: var(--radius); cursor: pointer; font-size: 0.9rem; transition: all 0.2s; }
+  .tab-btn:hover { border-color: var(--sakura); color: var(--text); }
+  .tab-btn.active { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #fff; border-color: transparent; font-weight: 600; }
+  .tab-content { display: none; } .tab-content.active { display: block; }
+
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-bottom: 20px; }
+  .card h2 { font-size: 1.15rem; margin-bottom: 16px; color: var(--sakura); display: flex; align-items: center; gap: 8px; }
+  .card h3 { font-size: 1rem; margin-bottom: 12px; color: var(--text); }
+
+  .form-group { margin-bottom: 16px; }
+  .form-group label { display: block; margin-bottom: 6px; font-size: 0.85rem; color: var(--text2); font-weight: 500; }
+  input[type="text"], input[type="password"], input[type="url"], input[type="number"], textarea, select { width: 100%; padding: 10px 14px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-size: 0.9rem; transition: border-color 0.2s; font-family: inherit; }
+  input:focus, textarea:focus, select:focus { outline: none; border-color: var(--sakura); }
+  textarea { min-height: 80px; resize: vertical; }
+
+  .btn { padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; font-size: 0.9rem; font-weight: 600; transition: all 0.2s; display: inline-flex; align-items: center; gap: 6px; }
+  .btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #fff; }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 4px 15px rgba(233,69,96,0.3); }
+  .btn-success { background: var(--success); color: #fff; } .btn-success:hover { opacity: 0.9; }
+  .btn-danger { background: var(--danger); color: #fff; } .btn-danger:hover { opacity: 0.9; }
+  .btn-ghost { background: transparent; border: 1px solid var(--border); color: var(--text2); } .btn-ghost:hover { border-color: var(--sakura); color: var(--text); }
+  .btn-sm { padding: 6px 12px; font-size: 0.8rem; } .btn-xs { padding: 4px 8px; font-size: 0.75rem; }
+  .btn-lg { padding: 14px 32px; font-size: 1.1rem; font-weight: 700; border-radius: 12px; letter-spacing: 0.5px; }
+  .btn-start { background: linear-gradient(135deg, #4ecca3, #38b28a); color: #fff; box-shadow: 0 4px 20px rgba(78,204,163,0.3); }
+  .btn-start:hover { transform: translateY(-2px); box-shadow: 0 6px 25px rgba(78,204,163,0.4); }
+  .btn-start:disabled { background: var(--border); color: var(--text3); cursor: not-allowed; box-shadow: none; transform: none; }
+  .btn-stop { background: linear-gradient(135deg, var(--danger), #c23050); color: #fff; box-shadow: 0 4px 20px rgba(233,69,96,0.3); }
+
+  .chip-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: var(--card2); border: 1px solid var(--border); border-radius: 20px; font-size: 0.8rem; color: var(--text); }
+  .chip.key-chip { border-color: var(--info); } .chip.group-chip { border-color: var(--success); }
+  .chip .chip-remove { cursor: pointer; color: var(--danger); font-weight: bold; font-size: 1rem; line-height: 1; } .chip .chip-remove:hover { color: #ff6b8a; }
+  .inline-add { display: flex; gap: 8px; margin-bottom: 12px; } .inline-add input { flex: 1; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; } @media (max-width: 768px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  .toggle-row { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); } .toggle-row:last-child { border-bottom: none; } .toggle-row label { margin-bottom: 0; }
+  .toggle { position: relative; width: 48px; height: 26px; } .toggle input { opacity: 0; width: 0; height: 0; }
+  .toggle .slider { position: absolute; inset: 0; background: var(--border); border-radius: 26px; cursor: pointer; transition: 0.3s; }
+  .toggle .slider::before { content: ''; position: absolute; height: 20px; width: 20px; left: 3px; bottom: 3px; background: #fff; border-radius: 50%; transition: 0.3s; }
+  .toggle input:checked + .slider { background: var(--success); } .toggle input:checked + .slider::before { transform: translateX(22px); }
+
+  .toast-container { position: fixed; bottom: 24px; right: 24px; z-index: 1000; display: flex; flex-direction: column; gap: 8px; }
+  .toast { padding: 12px 20px; border-radius: 8px; font-size: 0.9rem; font-weight: 500; animation: slideIn 0.3s ease; min-width: 250px; max-width: 400px; }
+  .toast.success { background: rgba(78,204,163,0.15); border: 1px solid var(--success); color: var(--success); }
+  .toast.error { background: rgba(233,69,96,0.15); border: 1px solid var(--danger); color: var(--danger); }
+  .toast.info { background: rgba(78,168,222,0.15); border: 1px solid var(--info); color: var(--info); }
+  .toast.warn { background: rgba(255,200,87,0.15); border: 1px solid var(--warn); color: var(--warn); }
+  @keyframes slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+
+  .info-box { background: rgba(78,168,222,0.08); border: 1px solid rgba(78,168,222,0.2); border-radius: 8px; padding: 12px 16px; font-size: 0.85rem; color: var(--info); margin-bottom: 16px; }
+  .warn-box { background: rgba(255,200,87,0.08); border: 1px solid rgba(255,200,87,0.2); border-radius: 8px; padding: 12px 16px; font-size: 0.85rem; color: var(--warn); margin-bottom: 16px; }
+
+  .spinner { display: inline-block; width: 16px; height: 16px; border: 2px solid var(--border); border-top-color: var(--sakura); border-radius: 50%; animation: spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .section-divider { border: none; border-top: 1px solid var(--border); margin: 20px 0; }
+  .masked-key { font-family: monospace; font-size: 0.8rem; }
+
+  .stat-row { display: flex; gap: 16px; margin-bottom: 20px; flex-wrap: wrap; }
+  .stat-box { flex: 1; min-width: 120px; background: var(--card2); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; text-align: center; }
+  .stat-box .stat-num { font-size: 1.6rem; font-weight: 700; color: var(--sakura); }
+  .stat-box .stat-label { font-size: 0.7rem; color: var(--text2); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px; }
+
+  .group-card { background: var(--card2); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; margin-bottom: 10px; display: flex; align-items: flex-start; gap: 14px; transition: border-color 0.2s; }
+  .group-card:hover { border-color: var(--sakura); } .group-card.wl { border-left: 3px solid var(--success); }
+  .group-card .gc-icon { width: 44px; height: 44px; background: var(--border); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+  .group-card.wl .gc-icon { background: rgba(78,204,163,0.15); }
+  .group-card .gc-info { flex: 1; min-width: 0; } .group-card .gc-name { font-weight: 600; font-size: 0.9rem; margin-bottom: 3px; word-break: break-word; }
+  .group-card .gc-meta { font-size: 0.78rem; color: var(--text2); display: flex; flex-wrap: wrap; gap: 10px; }
+  .group-card .gc-meta span { display: inline-flex; align-items: center; gap: 3px; }
+  .group-card .gc-actions { display: flex; flex-direction: column; gap: 5px; flex-shrink: 0; }
+  @media (max-width: 600px) { .group-card { flex-direction: column; gap: 8px; } .group-card .gc-actions { flex-direction: row; } }
+
+  /* Hero / Bot Control */
+  .hero { background: linear-gradient(135deg, var(--card) 0%, var(--card2) 100%); border: 2px solid var(--border); border-radius: 16px; padding: 32px; margin-bottom: 24px; text-align: center; }
+  .hero.connected { border-color: var(--success); } .hero.connecting { border-color: var(--warn); }
+  .hero h2 { font-size: 1.4rem; margin-bottom: 8px; color: var(--text); }
+  .hero p { color: var(--text2); font-size: 0.9rem; margin-bottom: 16px; }
+
+  /* Pairing code — BIG */
+  .pairing-box {
+    background: var(--card2); border: 3px solid var(--sakura); border-radius: 16px;
+    padding: 28px; margin: 20px auto; max-width: 480px; text-align: center;
+    animation: glow 3s ease-in-out infinite;
+  }
+  @keyframes glow { 0%,100% { box-shadow: 0 0 10px rgba(255,183,197,0.1); } 50% { box-shadow: 0 0 30px rgba(255,183,197,0.25); } }
+  .pairing-box .pairing-title { font-size: 1rem; color: var(--text2); margin-bottom: 8px; }
+  .pairing-box .pairing-code {
+    font-size: 2.8rem; font-weight: 800; letter-spacing: 6px; color: var(--sakura);
+    font-family: 'Courier New', monospace; margin: 12px 0;
+    text-shadow: 0 0 20px rgba(255,183,197,0.4);
+  }
+  .pairing-box .pairing-steps { font-size: 0.82rem; color: var(--text2); line-height: 1.8; margin-top: 16px; text-align: left; }
+  .pairing-box .pairing-steps span { color: var(--sakura); font-weight: 600; }
+
+  .qr-container { background: #fff; border-radius: 12px; padding: 20px; display: inline-block; margin: 16px 0; }
+  .qr-container canvas { display: block; }
+
+  /* Checklist */
+  .checklist { text-align: left; max-width: 420px; margin: 16px auto; }
+  .check-item { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 0.85rem; }
+  .check-item:last-child { border-bottom: none; }
+  .check-icon { font-size: 1.1rem; flex-shrink: 0; }
+  .check-icon.ok { color: var(--success); } .check-icon.warn { color: var(--warn); } .check-icon.error { color: var(--danger); } .check-icon.info { color: var(--info); }
+  .check-detail { color: var(--text2); font-size: 0.8rem; }
+
+  .copy-btn { cursor: pointer; color: var(--info); font-size: 0.85rem; transition: color 0.2s; } .copy-btn:hover { color: var(--sakura); }
+  .search-bar { display: flex; gap: 8px; margin-bottom: 16px; } .search-bar input { flex: 1; }
+
+  /* Phone input special */
+  .phone-input-group { display: flex; gap: 8px; margin: 16px 0; align-items: center; }
+  .phone-input-group .phone-prefix { padding: 10px 12px; background: var(--card2); border: 1px solid var(--border); border-radius: 8px; color: var(--text2); font-size: 0.9rem; font-weight: 600; }
+  .phone-input-group input { flex: 1; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🌸 Sakura Bot Admin</h1>
+  <div class="header-right"><span class="status-badge offline" id="botStatus">⚪ Belum Start</span></div>
+</div>
+
+<div class="container">
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="dashboard">🚀 Dashboard</button>
+    <button class="tab-btn" data-tab="general">⚙️ Umum</button>
+    <button class="tab-btn" data-tab="apikeys">🔑 API AI</button>
+    <button class="tab-btn" data-tab="groups">👥 Grup</button>
+    <button class="tab-btn" data-tab="sakura">🌸 Persona</button>
+    <button class="tab-btn" data-tab="badwords">🚫 Kata Kasar</button>
+  </div>
+
+  <!-- ======================== DASHBOARD ======================== -->
+  <div class="tab-content active" id="tab-dashboard">
+
+    <div class="hero" id="heroSection">
+      <h2 id="heroTitle">🌸 Sakura Bot</h2>
+      <p id="heroDesc">Masukkan nomor WhatsApp kamu, lalu klik Start Bot. Pairing code akan muncul di sini.</p>
+
+      <!-- Nomor WA Input — langsung di Dashboard -->
+      <div id="phoneSetup">
+        <div style="font-size:0.85rem;color:var(--text2);margin-bottom:8px;font-weight:600">📱 NOMOR WHATSAPP (WAJIB)</div>
+        <div class="phone-input-group">
+          <span class="phone-prefix">+62</span>
+          <input type="text" id="dashPhone" placeholder="81234567890" style="max-width:260px" oninput="savePhoneFromDashboard()">
+        </div>
+        <div style="font-size:0.75rem;color:var(--text3);margin-bottom:12px">Nomor HP yang terdaftar di WhatsApp. Tanpa +62, tanpa spasi.</div>
+      </div>
+
+      <!-- Checklist -->
+      <div class="checklist" id="readinessChecklist"></div>
+
+      <!-- Start / Stop buttons -->
+      <div id="botControls">
+        <button class="btn btn-start btn-lg" id="btnStartBot" onclick="startBot()">🚀 Start Bot</button>
+      </div>
+    </div>
+
+    <!-- Pairing Code Display -->
+    <div class="pairing-box" id="pairingCard" style="display:none">
+      <div class="pairing-title">📲 KODE PAIRING KAMU</div>
+      <div class="pairing-code" id="pairingCodeText">----</div>
+      <div class="pairing-steps">
+        <span>Langkah-langkah:</span><br>
+        1. Buka WhatsApp di HP<br>
+        2. Pergi ke <span>Perangkat Tertaut</span><br>
+        3. Klik <span>Tautkan Perangkat</span><br>
+        4. Pilih <span>"Tautkan pakai nomor telepon"</span><br>
+        5. Masukkan kode di atas
+      </div>
+    </div>
+
+    <!-- QR Code (fallback) -->
+    <div class="card" id="qrCard" style="display:none;text-align:center">
+      <h2>📱 Scan QR Code (Fallback)</h2>
+      <p style="color:var(--text2);font-size:0.85rem;margin-bottom:12px">Buka WhatsApp → Perangkat Tertaut → Scan QR</p>
+      <div class="qr-container" id="qrContainer"><canvas id="qrCanvas"></canvas></div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stat-row" id="statsRow" style="display:none">
+      <div class="stat-box"><div class="stat-num" id="statTotal">0</div><div class="stat-label">Grup</div></div>
+      <div class="stat-box"><div class="stat-num" id="statWhitelisted">0</div><div class="stat-label">Whitelist</div></div>
+      <div class="stat-box"><div class="stat-num" id="statApiKeys">0</div><div class="stat-label">API Key</div></div>
+      <div class="stat-box"><div class="stat-num" id="statMembers">0</div><div class="stat-label">Member</div></div>
+    </div>
+  </div>
+
+  <!-- ======================== UMUM ======================== -->
+  <div class="tab-content" id="tab-general">
+    <div class="grid-2">
+      <div class="card">
+        <h2>🤖 Pengaturan Bot</h2>
+        <div class="form-group"><label>Nama Bot</label><input type="text" id="cfg-botName" placeholder="Sakura"></div>
+        <div class="form-group"><label>Nomor Owner</label><input type="text" id="cfg-ownerNumber" placeholder="6281234567890"></div>
+        <div class="form-group"><label>Link Materi</label><input type="url" id="cfg-materiLink" placeholder="https://drive.google.com/..."></div>
+        <button class="btn btn-primary" onclick="saveGeneral()">💾 Simpan</button>
+      </div>
+      <div class="card">
+        <h2>📞 Login WhatsApp</h2>
+        <div class="info-box">💡 Mode default: <strong>Pairing Code</strong>. Masukkan nomor WhatsApp kamu, kode akan muncul di Dashboard saat Start Bot.</div>
+        <div class="form-group">
+          <label>Nomor WhatsApp (untuk Pairing Code)</label>
+          <div class="phone-input-group" style="margin-top:6px">
+            <span class="phone-prefix">+62</span>
+            <input type="text" id="cfg-pairingCodeNumber" placeholder="81234567890" oninput="syncPhoneToDashboard()">
+          </div>
+          <div style="font-size:0.75rem;color:var(--text3)">Tanpa +62, tanpa spasi. Contoh: 81234567890</div>
+        </div>
+        <div class="toggle-row">
+          <label>Respons ke Pesan Sendiri</label>
+          <div class="toggle"><input type="checkbox" id="cfg-respondToSelf"><span class="slider"></span></div>
+        </div>
+        <div style="margin-top:16px"><button class="btn btn-primary" onclick="saveGeneral()">💾 Simpan</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== API AI ======================== -->
+  <div class="tab-content" id="tab-apikeys">
+    <div class="card">
+      <h2>🔑 Gemini API Keys</h2>
+      <div class="info-box">💡 Tambahkan API key Gemini AI. Bot otomatis rotasi antar key kalau kena rate limit.</div>
+      <div class="form-group"><label>Model Gemini</label>
+        <select id="cfg-geminiModel">
+          <option value="gemini-2.5-flash-lite">gemini-2.5-flash-lite (cepat & murah)</option>
+          <option value="gemini-2.5-flash">gemini-2.5-flash (seimbang)</option>
+          <option value="gemini-2.5-pro">gemini-2.5-pro (pintar & mahal)</option>
+          <option value="gemini-2.0-flash">gemini-2.0-flash</option>
+          <option value="gemini-1.5-flash">gemini-1.5-flash</option>
+          <option value="gemini-1.5-pro">gemini-1.5-pro</option>
+        </select>
+      </div>
+      <hr class="section-divider">
+      <h3>Daftar API Key Aktif (<span id="keyCount">0</span>)</h3>
+      <div class="inline-add"><input type="text" id="newApiKey" placeholder="Masukkan API key Gemini baru..."><button class="btn btn-success btn-sm" onclick="addApiKey()">➕ Tambah</button></div>
+      <div class="chip-list" id="apiKeyChips"></div>
+      <div class="empty-state" id="noKeysMsg"><div class="emoji">😢</div>Belum ada API key. Sakura AI akan pakai fallback reply.</div>
+    </div>
+  </div>
+
+  <!-- ======================== GRUP ======================== -->
+  <div class="tab-content" id="tab-groups">
+    <div class="stat-row">
+      <div class="stat-box"><div class="stat-num" id="gStatTotal">0</div><div class="stat-label">Terdeteksi</div></div>
+      <div class="stat-box"><div class="stat-num" id="gStatWl">0</div><div class="stat-label">Whitelist</div></div>
+      <div class="stat-box"><div class="stat-num" id="gStatNo">0</div><div class="stat-label">Belum WL</div></div>
+    </div>
+    <div class="card">
+      <h2>🔍 Grup Terdeteksi</h2>
+      <div class="info-box">💡 Bot otomatis mencatat semua grup. Klik <strong>+ Whitelist</strong> untuk mengaktifkan fitur.</div>
+      <div class="search-bar"><input type="text" id="groupSearch" placeholder="🔍 Cari nama grup atau ID..." oninput="filterGroups()"><button class="btn btn-primary btn-sm" onclick="refreshDiscoveredGroups()">🔄 Refresh</button></div>
+      <div id="discoveredGroupsList"><div class="empty-state"><div class="emoji">📭</div>Start bot dulu untuk melihat daftar grup.</div></div>
+    </div>
+    <div class="card">
+      <h2>✍️ Tambah Manual</h2>
+      <div class="warn-box">⚠️ Hanya jika grup belum muncul di atas. Ketik <code>/getid</code> di grup untuk mendapatkan ID-nya.</div>
+      <div class="inline-add"><input type="text" id="newGroupId" placeholder="Masukkan ID grup (misal: 120363xxxxx@g.us)"><button class="btn btn-success btn-sm" onclick="addGroup()">➕ Tambah</button></div>
+    </div>
+    <div class="card">
+      <h2>✅ Whitelist Aktif (<span id="wlCount">0</span>)</h2>
+      <div class="chip-list" id="whitelistChips"></div>
+      <div class="empty-state" id="noWlMsg"><div class="emoji">📭</div>Belum ada grup di whitelist.</div>
+    </div>
+  </div>
+
+  <!-- ======================== PERSONA ======================== -->
+  <div class="tab-content" id="tab-sakura">
+    <div class="card">
+      <h2>🌸 Sakura Persona</h2>
+      <div class="info-box">💡 Persona mengatur karakter & gaya bicara Sakura AI.</div>
+      <div class="form-group"><label>Prompt Persona</label><textarea id="cfg-sakuraPersona" rows="8" placeholder="Kamu adalah Sakura..."></textarea></div>
+      <button class="btn btn-primary" onclick="savePersona()">💾 Simpan Persona</button>
+    </div>
+  </div>
+
+  <!-- ======================== KATA KASAR ======================== -->
+  <div class="tab-content" id="tab-badwords">
+    <div class="card">
+      <h2>🚫 Kata Kasar Tambahan</h2>
+      <div class="info-box">💡 Tambah kata kasar (pisah koma). Bawaan sudah termasuk kata umum ID & EN.</div>
+      <div class="form-group"><label>Kata Tambahan (pisah koma)</label><input type="text" id="cfg-badWordsExtra" placeholder="contoh: katasatu, katadua"></div>
+      <button class="btn btn-primary" onclick="saveBadWords()">💾 Simpan</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+<script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+<script>
+let currentConfig = {};
+let discoveredGroups = [];
+let groupFilter = '';
+let botState = { running: false, connected: false, connectionState: 'disconnected' };
+
+function showToast(message, type = 'info') {
+  const c = document.getElementById('toastContainer');
+  const t = document.createElement('div'); t.className = `toast ${type}`; t.textContent = message; c.appendChild(t);
+  setTimeout(() => { t.style.opacity = '0'; t.style.transition = 'opacity 0.3s'; setTimeout(() => t.remove(), 300); }, 3500);
+}
+
+async function apiGet(url) { const r = await fetch(url); return r.json(); }
+async function apiPost(url, body) { const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }); return r.json(); }
+async function apiPut(url, body) { const r = await fetch(url, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }); return r.json(); }
+
+function escHtml(s) { if (!s) return ''; const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+function maskKey(k) { if (!k || k.length < 10) return k || ''; return k.substring(0,6) + '••••••' + k.substring(k.length-4); }
+function timeAgo(ds) { const d = Date.now() - new Date(ds).getTime(); if (d<60000) return 'baru saja'; if (d<3600000) return Math.floor(d/60000)+' menit lalu'; if (d<86400000) return Math.floor(d/3600000)+' jam lalu'; return Math.floor(d/86400000)+' hari lalu'; }
+function copyToClipboard(t) { navigator.clipboard.writeText(t).then(()=>showToast('📋 Disalin!','info')).catch(()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');document.body.removeChild(a);showToast('📋 Disalin!','info');}); }
+
+// Tabs
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+  });
+});
+
+// ─── Config ────────────────────────────────────
+async function loadConfig() {
+  try {
+    const r = await apiGet('/api/config');
+    if (r.success) { currentConfig = r.data; renderConfig(r.data); }
+  } catch {}
+}
+
+function renderConfig(cfg) {
+  document.getElementById('cfg-botName').value = cfg.botName || '';
+  document.getElementById('cfg-ownerNumber').value = cfg.ownerNumber || '';
+  document.getElementById('cfg-materiLink').value = cfg.materiLink || '';
+  document.getElementById('cfg-respondToSelf').checked = !!cfg.respondToSelf;
+
+  // Sync phone to both Dashboard & Umum
+  const phone = cfg.pairingCodeNumber || '';
+  document.getElementById('cfg-pairingCodeNumber').value = phone;
+  document.getElementById('dashPhone').value = phone;
+
+  const keys = cfg.geminiApiKeys || [];
+  document.getElementById('keyCount').textContent = keys.length;
+  document.getElementById('noKeysMsg').style.display = keys.length > 0 ? 'none' : 'block';
+  document.getElementById('apiKeyChips').innerHTML = keys.map(k =>
+    `<div class="chip key-chip"><span class="masked-key" title="Klik untuk reveal" onclick="this.textContent='${k.replace(/'/g,"\\'")}'">${maskKey(k)}</span><span class="chip-remove" onclick="removeApiKey('${k.replace(/'/g,"\\'")}')">&times;</span></div>`
+  ).join('');
+
+  document.getElementById('cfg-geminiModel').value = cfg.geminiModel || 'gemini-2.5-flash-lite';
+
+  const wl = cfg.whitelistGroups || [];
+  document.getElementById('wlCount').textContent = wl.length;
+  document.getElementById('noWlMsg').style.display = wl.length > 0 ? 'none' : 'block';
+  document.getElementById('whitelistChips').innerHTML = wl.map(g =>
+    `<div class="chip group-chip"><span>${g}</span><span class="chip-remove" onclick="removeGroup('${g}')">&times;</span></div>`
+  ).join('');
+
+  document.getElementById('cfg-sakuraPersona').value = cfg.sakuraPersona || '';
+  document.getElementById('cfg-badWordsExtra').value = cfg.badWordsExtra || '';
+}
+
+// ─── Phone sync between Dashboard & Umum ───────
+function savePhoneFromDashboard() {
+  const phone = document.getElementById('dashPhone').value.trim();
+  document.getElementById('cfg-pairingCodeNumber').value = phone;
+  // Auto-save ke config
+  dynSavePhone(phone);
+}
+
+function syncPhoneToDashboard() {
+  const phone = document.getElementById('cfg-pairingCodeNumber').value.trim();
+  document.getElementById('dashPhone').value = phone;
+  dynSavePhone(phone);
+}
+
+let phoneTimer = null;
+function dynSavePhone(phone) {
+  clearTimeout(phoneTimer);
+  phoneTimer = setTimeout(async () => {
+    try {
+      await apiPut('/api/config', { pairingCodeNumber: phone, usePairingCode: true });
+      currentConfig.pairingCodeNumber = phone;
+      currentConfig.usePairingCode = true;
+      loadReadiness();
+    } catch {}
+  }, 500);
+}
+
+// ─── Save functions ────────────────────────────
+async function saveGeneral() {
+  const data = {
+    botName: document.getElementById('cfg-botName').value.trim(),
+    ownerNumber: document.getElementById('cfg-ownerNumber').value.trim(),
+    materiLink: document.getElementById('cfg-materiLink').value.trim(),
+    pairingCodeNumber: document.getElementById('cfg-pairingCodeNumber').value.trim(),
+    usePairingCode: true,
+    respondToSelf: document.getElementById('cfg-respondToSelf').checked,
+  };
+  try {
+    const r = await apiPut('/api/config', data);
+    if (r.success) { currentConfig = r.data; renderConfig(r.data); showToast('✅ Disimpan!', 'success'); loadReadiness(); }
+  } catch { showToast('❌ Gagal', 'error'); }
+}
+
+async function addApiKey() {
+  const i = document.getElementById('newApiKey'); const k = i.value.trim();
+  if (!k) return showToast('API key wajib diisi!', 'error');
+  try { const r = await apiPost('/api/config/apikey/add', { apiKey: k }); if (r.success) { currentConfig=r.data; renderConfig(r.data); i.value=''; showToast('✅ API key ditambahkan!', 'success'); loadReadiness(); } } catch {}
+}
+async function removeApiKey(k) {
+  if (!confirm('Hapus API key ini?')) return;
+  try { const r = await apiPost('/api/config/apikey/remove', { apiKey: k }); if (r.success) { currentConfig=r.data; renderConfig(r.data); showToast('🗑️ Dihapus', 'info'); loadReadiness(); } } catch {}
+}
+async function addGroup() {
+  const i = document.getElementById('newGroupId'); const g = i.value.trim();
+  if (!g) return showToast('ID grup wajib diisi!', 'error');
+  try { const r = await apiPost('/api/config/group/add', { groupId: g }); if (r.success) { currentConfig=r.data; renderConfig(r.data); i.value=''; showToast('✅ Grup ditambahkan!', 'success'); loadReadiness(); loadDiscoveredGroups(); } } catch {}
+}
+async function removeGroup(g) {
+  if (!confirm('Hapus dari whitelist?')) return;
+  try { const r = await apiPost('/api/config/group/remove', { groupId: g }); if (r.success) { currentConfig=r.data; renderConfig(r.data); showToast('🗑️ Dihapus', 'info'); loadReadiness(); loadDiscoveredGroups(); } } catch {}
+}
+async function addGroupDirect(g) {
+  try { const r = await apiPost('/api/config/group/add', { groupId: g }); if (r.success) { currentConfig=r.data; renderConfig(r.data); showToast('✅ Grup ditambahkan ke whitelist!', 'success'); loadReadiness(); loadDiscoveredGroups(); } } catch {}
+}
+async function savePersona() {
+  try { const r = await apiPut('/api/config', { sakuraPersona: document.getElementById('cfg-sakuraPersona').value.trim() }); if (r.success) { currentConfig=r.data; showToast('✅ Persona disimpan!', 'success'); } } catch {}
+}
+async function saveBadWords() {
+  try { const r = await apiPut('/api/config', { badWordsExtra: document.getElementById('cfg-badWordsExtra').value.trim() }); if (r.success) { currentConfig=r.data; showToast('✅ Disimpan!', 'success'); } } catch {}
+}
+
+// ─── BOT CONTROL ───────────────────────────────
+async function startBot() {
+  const btn = document.getElementById('btnStartBot');
+  btn.disabled = true; btn.innerHTML = '<div class="spinner"></div> Menghubungkan...';
+
+  // Pastikan nomor tersimpan dulu
+  const phone = document.getElementById('dashPhone').value.trim();
+  if (phone) {
+    try { await apiPut('/api/config', { pairingCodeNumber: phone, usePairingCode: true }); } catch {}
+  }
+
+  try {
+    const r = await apiPost('/api/bot/start', {});
+    if (r.success) {
+      showToast('🚀 Bot dimulai! Pairing code akan muncul...', 'success');
+      if (r.warnings && r.warnings.length) r.warnings.forEach(w => showToast('⚠️ ' + w, 'warn'));
+    } else {
+      showToast('❌ ' + (r.error || 'Gagal'), 'error');
+      btn.disabled = false; btn.innerHTML = '🚀 Start Bot';
+    }
+  } catch (e) { showToast('❌ Error: ' + e.message, 'error'); btn.disabled = false; btn.innerHTML = '🚀 Start Bot'; }
+}
+
+async function stopBot() {
+  if (!confirm('Hentikan bot?')) return;
+  try { const r = await apiPost('/api/bot/stop', {}); if (r.success) showToast('🛑 Bot dihentikan.', 'info'); else showToast('❌ ' + (r.error||''), 'error'); } catch {}
+}
+
+async function checkBotStatus() {
+  try {
+    const r = await apiGet('/api/bot/status');
+    if (r.success) { botState = r.data; renderBotStatus(); }
+  } catch {}
+}
+
+function renderBotStatus() {
+  const badge = document.getElementById('botStatus');
+  const hero = document.getElementById('heroSection');
+  const heroTitle = document.getElementById('heroTitle');
+  const heroDesc = document.getElementById('heroDesc');
+  const controls = document.getElementById('botControls');
+  const phoneSetup = document.getElementById('phoneSetup');
+  const pairingCard = document.getElementById('pairingCard');
+  const qrCard = document.getElementById('qrCard');
+  const statsRow = document.getElementById('statsRow');
+
+  const st = botState.connectionState;
+
+  if (st === 'connected') {
+    badge.className = 'status-badge online'; badge.textContent = '🟢 Bot Online';
+    hero.className = 'hero connected';
+    heroTitle.textContent = '✅ Bot Terhubung ke WhatsApp!';
+    heroDesc.textContent = `Bot aktif sebagai ${botState.botName || 'Sakura'}. Semua fitur berjalan.`;
+    phoneSetup.style.display = 'none';
+    controls.innerHTML = '<button class="btn btn-stop btn-lg" onclick="stopBot()">🛑 Stop Bot</button>';
+    pairingCard.style.display = 'none'; qrCard.style.display = 'none'; statsRow.style.display = 'flex';
+    updateDashboardStats();
+
+  } else if (st === 'connecting') {
+    badge.className = 'status-badge connecting'; badge.textContent = '🟡 Menghubungkan...';
+    hero.className = 'hero connecting';
+    heroTitle.textContent = '⏳ Menghubungkan ke WhatsApp...';
+    heroDesc.textContent = 'Pairing code atau QR Code akan muncul di bawah.';
+    phoneSetup.style.display = 'none';
+    controls.innerHTML = '<button class="btn btn-ghost btn-lg" onclick="stopBot()">🛑 Batal</button>';
+
+    // Pairing code? Tampilkan besar!
+    if (botState.pairingCode) {
+      pairingCard.style.display = 'block';
+      document.getElementById('pairingCodeText').textContent = botState.pairingCode.formatted || botState.pairingCode.raw;
+      qrCard.style.display = 'none';
+    } else if (botState.hasQR) {
+      // QR = fallback kalau pairing gagal
+      qrCard.style.display = 'block';
+      pairingCard.style.display = 'none';
+      loadQRCode();
+    } else {
+      // Masih nunggu pairing code muncul
+      pairingCard.style.display = 'block';
+      document.getElementById('pairingCodeText').textContent = '⏳ ...';
+      qrCard.style.display = 'none';
+    }
+    statsRow.style.display = 'none';
+
+  } else {
+    badge.className = 'status-badge offline'; badge.textContent = '⚪ Belum Start';
+    hero.className = 'hero';
+    heroTitle.textContent = '🌸 Sakura Bot';
+    heroDesc.textContent = 'Masukkan nomor WhatsApp kamu, lalu klik Start Bot. Pairing code akan muncul di sini.';
+    phoneSetup.style.display = 'block';
+    controls.innerHTML = '<button class="btn btn-start btn-lg" id="btnStartBot" onclick="startBot()">🚀 Start Bot</button>';
+    pairingCard.style.display = 'none'; qrCard.style.display = 'none'; statsRow.style.display = 'none';
+  }
+}
+
+async function loadQRCode() {
+  try {
+    const r = await apiGet('/api/bot/qr');
+    if (r.success && r.data.qr) {
+      const canvas = document.getElementById('qrCanvas');
+      if (typeof QRCode !== 'undefined') {
+        QRCode.toCanvas(canvas, r.data.qr, { width: 256, margin: 2, color: { dark: '#000000', light: '#ffffff' } });
+      }
+    }
+  } catch {}
+}
+
+function updateDashboardStats() {
+  const wl = currentConfig.whitelistGroups || [];
+  document.getElementById('statTotal').textContent = discoveredGroups.length;
+  document.getElementById('statWhitelisted').textContent = wl.length;
+  document.getElementById('statApiKeys').textContent = (currentConfig.geminiApiKeys || []).length;
+  document.getElementById('statMembers').textContent = discoveredGroups.reduce((s,g) => s + (g.memberCount||0), 0);
+}
+
+// ─── Readiness ─────────────────────────────────
+async function loadReadiness() {
+  try {
+    const r = await apiGet('/api/config/validate');
+    if (r.success) renderReadiness(r.data);
+  } catch {}
+}
+
+function renderReadiness(data) {
+  const c = document.getElementById('readinessChecklist');
+  let html = '<div style="text-align:center;margin-bottom:8px;color:var(--text2);font-size:0.85rem;font-weight:600">CEK KESIAPAN</div>';
+  for (const ch of data.checks) {
+    const icon = ch.status === 'ok' ? '✅' : ch.status === 'error' ? '❌' : ch.status === 'warn' ? '⚠️' : 'ℹ️';
+    html += `<div class="check-item"><span class="check-icon ${ch.status}">${icon}</span><div><div>${escHtml(ch.label)}</div><div class="check-detail">${escHtml(ch.detail)}</div></div></div>`;
+  }
+  c.innerHTML = html;
+}
+
+// ─── Discovered Groups ─────────────────────────
+async function loadDiscoveredGroups() {
+  try { const r = await apiGet('/api/groups/discovered'); if (r.success) { discoveredGroups = r.data || []; renderDiscoveredGroups(); updateGroupStats(); } } catch {}
+}
+async function refreshDiscoveredGroups() {
+  document.getElementById('discoveredGroupsList').innerHTML = '<div style="text-align:center;padding:20px"><div class="spinner"></div> Sync...</div>';
+  try { const r = await apiPost('/api/groups/refresh', {}); if (r.success) { discoveredGroups = r.data || []; renderDiscoveredGroups(); updateGroupStats(); showToast('✅ ' + (r.message||'OK'), 'success'); } else { showToast('❌ '+(r.error||''), 'error'); loadDiscoveredGroups(); } } catch { loadDiscoveredGroups(); }
+}
+function updateGroupStats() {
+  const wl = currentConfig.whitelistGroups || [];
+  const total = discoveredGroups.length; const wlc = discoveredGroups.filter(g => g.isWhitelisted).length;
+  document.getElementById('gStatTotal').textContent = total;
+  document.getElementById('gStatWl').textContent = wlc;
+  document.getElementById('gStatNo').textContent = total - wlc;
+}
+function filterGroups() { groupFilter = document.getElementById('groupSearch').value.toLowerCase().trim(); renderDiscoveredGroups(); }
+function renderDiscoveredGroups() {
+  const c = document.getElementById('discoveredGroupsList');
+  let gs = discoveredGroups;
+  if (groupFilter) gs = gs.filter(g => (g.name&&g.name.toLowerCase().includes(groupFilter)) || (g.id&&g.id.toLowerCase().includes(groupFilter)));
+  gs.sort((a,b) => { if (a.isWhitelisted!==b.isWhitelisted) return a.isWhitelisted?-1:1; return (b.memberCount||0)-(a.memberCount||0); });
+  if (!gs.length) { c.innerHTML = `<div class="empty-state"><div class="emoji">${groupFilter?'🔍':'📭'}</div>${groupFilter?'Tidak ada grup cocok.':'Start bot dulu untuk melihat grup.'}</div>`; return; }
+  let h = '';
+  for (const g of gs) {
+    h += `<div class="group-card ${g.isWhitelisted?'wl':''}"><div class="gc-icon">${g.isWhitelisted?'✅':'👥'}</div><div class="gc-info"><div class="gc-name">${escHtml(g.name||'(tanpa nama)')}</div><div class="gc-meta"><span>🆔 <span class="copy-btn" onclick="copyToClipboard('${g.id}')">${escHtml(g.id)}</span></span><span>👥 ${g.memberCount||'?'}</span>${g.lastSeen?`<span>🕐 ${timeAgo(g.lastSeen)}</span>`:''}</div></div><div class="gc-actions">${g.isWhitelisted?`<button class="btn btn-danger btn-xs" onclick="removeGroup('${g.id}')">🗑 Hapus</button>`:`<button class="btn btn-success btn-xs" onclick="addGroupDirect('${g.id}')">✅ + WL</button>`}<button class="btn btn-ghost btn-xs" onclick="copyToClipboard('${g.id}')">📋</button></div></div>`;
+  }
+  c.innerHTML = h;
+}
+
+// Enter key
+document.getElementById('newApiKey').addEventListener('keypress', e => { if (e.key==='Enter') addApiKey(); });
+document.getElementById('newGroupId').addEventListener('keypress', e => { if (e.key==='Enter') addGroup(); });
+document.getElementById('dashPhone').addEventListener('keypress', e => { if (e.key==='Enter') startBot(); });
+document.getElementById('cfg-geminiModel').addEventListener('change', async function() {
+  try { const r = await apiPut('/api/config', { geminiModel: this.value }); if (r.success) { currentConfig=r.data; showToast('✅ Model diubah', 'success'); } } catch {}
+});
+
+// ─── Init ──────────────────────────────────────
+loadConfig();
+loadReadiness();
+checkBotStatus();
+setInterval(checkBotStatus, 2000); // poll lebih cepat biar pairing code cepat muncul
+setInterval(loadDiscoveredGroups, 30000);
+</script>
+</body>
+</html>

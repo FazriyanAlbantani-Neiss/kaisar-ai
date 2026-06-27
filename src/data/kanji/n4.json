@@ -1,0 +1,4178 @@
+[
+  {
+    "jmdict_seq": 1589040,
+    "kana": "おくれる",
+    "kanji": "遅れる",
+    "waller_definition": "terlambat",
+    "translated": true,
+    "id": 1
+  },
+  {
+    "jmdict_seq": 1404700,
+    "kana": "たす",
+    "kanji": "足す",
+    "waller_definition": "menambahkan nomor",
+    "translated": true,
+    "id": 2
+  },
+  {
+    "jmdict_seq": 1349480,
+    "kana": "しょうち",
+    "kanji": "承知",
+    "waller_definition": "menyetujui",
+    "translated": true,
+    "id": 3
+  },
+  {
+    "jmdict_seq": 1198360,
+    "kana": "かいぎ",
+    "kanji": "会議",
+    "waller_definition": "pertemuan",
+    "translated": true,
+    "id": 4
+  },
+  {
+    "jmdict_seq": 1476430,
+    "kana": "はず",
+    "kanji": "筈",
+    "waller_definition": "seharusnya begitu",
+    "translated": true,
+    "id": 5
+  },
+  {
+    "jmdict_seq": 1592500,
+    "kana": "ぐあい",
+    "kanji": "具合",
+    "waller_definition": "kondisi, kesehatan",
+    "translated": true,
+    "id": 6
+  },
+  {
+    "jmdict_seq": 1402730,
+    "kana": "おくる",
+    "kanji": "送る",
+    "waller_definition": "mengirim",
+    "translated": true,
+    "id": 7
+  },
+  {
+    "jmdict_seq": 1238550,
+    "kana": "かがみ",
+    "kanji": "鏡",
+    "waller_definition": "cermin",
+    "translated": true,
+    "id": 8
+  },
+  {
+    "jmdict_seq": 1546200,
+    "kana": "よう",
+    "kanji": "用",
+    "waller_definition": "menggunakan",
+    "translated": true,
+    "id": 9
+  },
+  {
+    "jmdict_seq": 1153890,
+    "kana": "あんしん",
+    "kanji": "安心",
+    "waller_definition": "lega",
+    "translated": true,
+    "id": 10
+  },
+  {
+    "jmdict_seq": 1599400,
+    "kana": "なおる",
+    "kanji": "治る",
+    "waller_definition": "disembuhkan, untuk disembuhkan",
+    "translated": true,
+    "id": 11
+  },
+  {
+    "jmdict_seq": 1238410,
+    "kana": "きょうみ",
+    "kanji": "興味",
+    "waller_definition": "suatu minat",
+    "translated": true,
+    "id": 12
+  },
+  {
+    "jmdict_seq": 1329000,
+    "kana": "しゅみ",
+    "kanji": "趣味",
+    "waller_definition": "hobi",
+    "translated": true,
+    "id": 13
+  },
+  {
+    "jmdict_seq": 1195840,
+    "kana": "かちょう",
+    "kanji": "課長",
+    "waller_definition": "manajer bagian",
+    "translated": true,
+    "id": 14
+  },
+  {
+    "jmdict_seq": 1365980,
+    "kana": "すすむ",
+    "kanji": "進む",
+    "waller_definition": "membuat kemajuan",
+    "translated": true,
+    "id": 15
+  },
+  {
+    "jmdict_seq": 1172910,
+    "kana": "うんどう",
+    "kanji": "運動",
+    "waller_definition": "berolahraga",
+    "translated": true,
+    "id": 16
+  },
+  {
+    "jmdict_seq": 1538440,
+    "kana": "おどる",
+    "kanji": "踊る",
+    "waller_definition": "menari",
+    "translated": true,
+    "id": 17
+  },
+  {
+    "jmdict_seq": 1517480,
+    "kana": "ほうりつ",
+    "kanji": "法律",
+    "waller_definition": "hukum",
+    "translated": true,
+    "id": 18
+  },
+  {
+    "jmdict_seq": 1247250,
+    "kana": "きみ",
+    "kanji": "君",
+    "waller_definition": "(informal) Kamu (digunakan oleh laki-laki terhadap perempuan)",
+    "translated": true,
+    "id": 19
+  },
+  {
+    "jmdict_seq": 1293650,
+    "kana": "さらいしゅう",
+    "kanji": "さ来週",
+    "waller_definition": "minggu berikutnya",
+    "translated": true,
+    "id": 20
+  },
+  {
+    "jmdict_seq": 1269130,
+    "kana": "くれる",
+    "kanji": "呉れる",
+    "waller_definition": "memberi",
+    "translated": true,
+    "id": 21
+  },
+  {
+    "jmdict_seq": 1593410,
+    "kana": "こむ",
+    "kanji": "込む",
+    "waller_definition": "menjadi ramai",
+    "translated": true,
+    "id": 22
+  },
+  {
+    "jmdict_seq": 1351360,
+    "kana": "わらう",
+    "kanji": "笑う",
+    "waller_definition": "tertawa, tersenyum",
+    "translated": true,
+    "id": 23
+  },
+  {
+    "jmdict_seq": 1396860,
+    "kana": "そぼ",
+    "kanji": "祖母",
+    "waller_definition": "nenek",
+    "translated": true,
+    "id": 24
+  },
+  {
+    "jmdict_seq": 1445690,
+    "kana": "おこる",
+    "kanji": "怒る",
+    "waller_definition": "menjadi marah, menjadi marah",
+    "translated": true,
+    "id": 25
+  },
+  {
+    "jmdict_seq": 1350610,
+    "kana": "やける",
+    "kanji": "焼ける",
+    "waller_definition": "dibakar, untuk dipanggang",
+    "translated": true,
+    "id": 26
+  },
+  {
+    "jmdict_seq": 1367120,
+    "kana": "にんぎょう",
+    "kanji": "人形",
+    "waller_definition": "boneka, gambar",
+    "translated": true,
+    "id": 27
+  },
+  {
+    "jmdict_seq": 1531190,
+    "kana": "むすめ",
+    "kanji": "娘",
+    "waller_definition": "putri (rendah hati).",
+    "translated": true,
+    "id": 28
+  },
+  {
+    "jmdict_seq": 1433680,
+    "kana": "つける",
+    "kanji": "漬ける",
+    "waller_definition": "merendam, untuk mengasinkan",
+    "translated": true,
+    "id": 29
+  },
+  {
+    "jmdict_seq": 1257110,
+    "kana": "かたい",
+    "kanji": "固い",
+    "waller_definition": "keras",
+    "translated": true,
+    "id": 30
+  },
+  {
+    "jmdict_seq": 1242350,
+    "kana": "きんじょ",
+    "kanji": "近所",
+    "waller_definition": "lingkungan",
+    "translated": true,
+    "id": 31
+  },
+  {
+    "jmdict_seq": 1346370,
+    "kana": "めしあがる",
+    "kanji": "召し上がる",
+    "waller_definition": "(sopan) untuk makan",
+    "translated": true,
+    "id": 32
+  },
+  {
+    "jmdict_seq": 1172400,
+    "kana": "うそ",
+    "kanji": "嘘",
+    "waller_definition": "sebuah kebohongan",
+    "translated": true,
+    "id": 33
+  },
+  {
+    "jmdict_seq": 1227370,
+    "kana": "ひさしぶり",
+    "kanji": "久しぶり",
+    "waller_definition": "setelah sekian lama",
+    "translated": true,
+    "id": 34
+  },
+  {
+    "jmdict_seq": 1518540,
+    "kana": "なくなる",
+    "kanji": "亡くなる",
+    "waller_definition": "mati",
+    "translated": true,
+    "id": 35
+  },
+  {
+    "jmdict_seq": 1591150,
+    "kana": "きこえる",
+    "kanji": "聞こえる",
+    "waller_definition": "didengar",
+    "translated": true,
+    "id": 36
+  },
+  {
+    "jmdict_seq": 1323010,
+    "kana": "あやまる",
+    "kanji": "謝る",
+    "waller_definition": "meminta maaf",
+    "translated": true,
+    "id": 37
+  },
+  {
+    "jmdict_seq": 1192700,
+    "kana": "かがく",
+    "kanji": "科学",
+    "waller_definition": "sains",
+    "translated": true,
+    "id": 38
+  },
+  {
+    "jmdict_seq": 1310680,
+    "kana": "やめる",
+    "kanji": "止める",
+    "waller_definition": "berhenti",
+    "translated": true,
+    "id": 39
+  },
+  {
+    "jmdict_seq": 1259140,
+    "kana": "みえる",
+    "kanji": "見える",
+    "waller_definition": "terlihat",
+    "translated": true,
+    "id": 40
+  },
+  {
+    "jmdict_seq": 1214330,
+    "kana": "かんたん",
+    "kanji": "簡単",
+    "waller_definition": "sederhana",
+    "translated": true,
+    "id": 41
+  },
+  {
+    "jmdict_seq": 1537980,
+    "kana": "やくにたつ",
+    "kanji": "役に立つ",
+    "waller_definition": "membantu",
+    "translated": true,
+    "id": 42
+  },
+  {
+    "jmdict_seq": 1432850,
+    "kana": "かよう",
+    "kanji": "通う",
+    "waller_definition": "bepergian",
+    "translated": true,
+    "id": 43
+  },
+  {
+    "jmdict_seq": 1495740,
+    "kana": "つく",
+    "kanji": "付く",
+    "waller_definition": "dilampirkan",
+    "translated": true,
+    "id": 44
+  },
+  {
+    "jmdict_seq": 1307770,
+    "kana": "こ",
+    "kanji": "子",
+    "waller_definition": "anak",
+    "translated": true,
+    "id": 45
+  },
+  {
+    "jmdict_seq": 1552760,
+    "kana": "るす",
+    "kanji": "留守",
+    "waller_definition": "ketiadaan",
+    "translated": true,
+    "id": 46
+  },
+  {
+    "jmdict_seq": 1505600,
+    "kana": "ぶんぽう",
+    "kanji": "文法",
+    "waller_definition": "tata bahasa",
+    "translated": true,
+    "id": 47
+  },
+  {
+    "jmdict_seq": 1589500,
+    "kana": "おりる",
+    "kanji": "下りる",
+    "waller_definition": "turun",
+    "translated": true,
+    "id": 48
+  },
+  {
+    "jmdict_seq": 1376600,
+    "kana": "ただしい",
+    "kanji": "正しい",
+    "waller_definition": "benar",
+    "translated": true,
+    "id": 49
+  },
+  {
+    "jmdict_seq": 1320140,
+    "kana": "しっぱい",
+    "kanji": "失敗",
+    "waller_definition": "kegagalan, kesalahan",
+    "translated": true,
+    "id": 50
+  },
+  {
+    "jmdict_seq": 1360930,
+    "kana": "しんぱい",
+    "kanji": "心配",
+    "waller_definition": "khawatir",
+    "translated": true,
+    "id": 51
+  },
+  {
+    "jmdict_seq": 1358490,
+    "kana": "しょくじ",
+    "kanji": "食事",
+    "waller_definition": "makan",
+    "translated": true,
+    "id": 52
+  },
+  {
+    "jmdict_seq": 1606810,
+    "kana": "わりあい",
+    "kanji": "割合",
+    "waller_definition": "tarif, rasio, persentase",
+    "translated": true,
+    "id": 53
+  },
+  {
+    "jmdict_seq": 1546880,
+    "kana": "おどり",
+    "kanji": "踊り",
+    "waller_definition": "sebuah tarian",
+    "translated": true,
+    "id": 54
+  },
+  {
+    "jmdict_seq": 1501620,
+    "kana": "はらう",
+    "kanji": "払う",
+    "waller_definition": "membayar",
+    "translated": true,
+    "id": 55
+  },
+  {
+    "jmdict_seq": 1586265,
+    "kana": "すく",
+    "kanji": "空く",
+    "waller_definition": "menjadi kosong",
+    "translated": true,
+    "id": 56
+  },
+  {
+    "jmdict_seq": 1581710,
+    "kana": "ひるま",
+    "kanji": "昼間",
+    "waller_definition": "siang hari, siang hari",
+    "translated": true,
+    "id": 57
+  },
+  {
+    "jmdict_seq": 1578700,
+    "kana": "こうじょう",
+    "kanji": "工場",
+    "waller_definition": "pabrik",
+    "translated": true,
+    "id": 58
+  },
+  {
+    "jmdict_seq": 1207270,
+    "kana": "たのしむ",
+    "kanji": "楽む",
+    "waller_definition": "menikmati diri sendiri",
+    "translated": true,
+    "id": 59
+  },
+  {
+    "jmdict_seq": 1519230,
+    "kana": "わすれもの",
+    "kanji": "忘れ物",
+    "waller_definition": "artikel yang hilang",
+    "translated": true,
+    "id": 60
+  },
+  {
+    "jmdict_seq": 1313080,
+    "kana": "はいしゃ",
+    "kanji": "歯医者",
+    "waller_definition": "dokter gigi",
+    "translated": true,
+    "id": 61
+  },
+  {
+    "jmdict_seq": 1543750,
+    "kana": "よやく",
+    "kanji": "予約",
+    "waller_definition": "reservasi",
+    "translated": true,
+    "id": 62
+  },
+  {
+    "jmdict_seq": 1258520,
+    "kana": "けんきゅう",
+    "kanji": "研究",
+    "waller_definition": "riset",
+    "translated": true,
+    "id": 63
+  },
+  {
+    "jmdict_seq": 1457730,
+    "kana": "うち",
+    "kanji": "内",
+    "waller_definition": "di dalam",
+    "translated": true,
+    "id": 64
+  },
+  {
+    "jmdict_seq": 1414920,
+    "kana": "だいぶ",
+    "kanji": "大分",
+    "waller_definition": "sangat",
+    "translated": true,
+    "id": 65
+  },
+  {
+    "jmdict_seq": 1421630,
+    "kana": "はずかしい",
+    "kanji": "恥ずかしい",
+    "waller_definition": "malu",
+    "translated": true,
+    "id": 66
+  },
+  {
+    "jmdict_seq": 1487660,
+    "kana": "ひつよう",
+    "kanji": "必要",
+    "waller_definition": "diperlukan",
+    "translated": true,
+    "id": 67
+  },
+  {
+    "jmdict_seq": 2846390,
+    "kana": "なおる",
+    "kanji": "直る",
+    "waller_definition": "diperbaiki, untuk diperbaiki",
+    "translated": true,
+    "id": 68
+  },
+  {
+    "jmdict_seq": 1549660,
+    "kana": "りよう",
+    "kanji": "利用",
+    "waller_definition": "pemanfaatan",
+    "translated": true,
+    "id": 69
+  },
+  {
+    "jmdict_seq": 1313850,
+    "kana": "じこ",
+    "kanji": "事故",
+    "waller_definition": "kecelakaan",
+    "translated": true,
+    "id": 70
+  },
+  {
+    "jmdict_seq": 1584060,
+    "kana": "つつむ",
+    "kanji": "包む",
+    "waller_definition": "membungkus",
+    "translated": true,
+    "id": 71
+  },
+  {
+    "jmdict_seq": 1588730,
+    "kana": "えらぶ",
+    "kanji": "選ぶ",
+    "waller_definition": "memilih",
+    "translated": true,
+    "id": 72
+  },
+  {
+    "jmdict_seq": 1222590,
+    "kana": "きぶん",
+    "kanji": "気分",
+    "waller_definition": "suasana hati",
+    "translated": true,
+    "id": 73
+  },
+  {
+    "jmdict_seq": 1255430,
+    "kana": "つき",
+    "kanji": "月",
+    "waller_definition": "bulan",
+    "translated": true,
+    "id": 74
+  },
+  {
+    "jmdict_seq": 1155180,
+    "kana": "いない",
+    "kanji": "以内",
+    "waller_definition": "di dalam",
+    "translated": true,
+    "id": 75
+  },
+  {
+    "jmdict_seq": 1497980,
+    "kana": "まける",
+    "kanji": "負ける",
+    "waller_definition": "kalah",
+    "translated": true,
+    "id": 76
+  },
+  {
+    "jmdict_seq": 1341670,
+    "kana": "じゅんび",
+    "kanji": "準備",
+    "waller_definition": "mempersiapkan",
+    "translated": true,
+    "id": 77
+  },
+  {
+    "jmdict_seq": 1404390,
+    "kana": "むすこ",
+    "kanji": "息子",
+    "waller_definition": "(rendah hati) nak",
+    "translated": true,
+    "id": 78
+  },
+  {
+    "jmdict_seq": 1582200,
+    "kana": "とちゅう",
+    "kanji": "途中",
+    "waller_definition": "dalam perjalanan",
+    "translated": true,
+    "id": 79
+  },
+  {
+    "jmdict_seq": 1589350,
+    "kana": "おもう",
+    "kanji": "思う",
+    "waller_definition": "berpikir, merasakan",
+    "translated": true,
+    "id": 80
+  },
+  {
+    "jmdict_seq": 1589060,
+    "kana": "おこなう",
+    "kanji": "行う",
+    "waller_definition": "melakukan",
+    "translated": true,
+    "id": 81
+  },
+  {
+    "jmdict_seq": 1002500,
+    "kana": "おみやげ",
+    "kanji": "お土産",
+    "waller_definition": "suvenir",
+    "translated": true,
+    "id": 82
+  },
+  {
+    "jmdict_seq": 1215260,
+    "kana": "まにあう",
+    "kanji": "間に合う",
+    "waller_definition": "tepat waktu",
+    "translated": true,
+    "id": 83
+  },
+  {
+    "jmdict_seq": 1606680,
+    "kana": "わく",
+    "kanji": "沸く",
+    "waller_definition": "mendidih, menjadi panas, menjadi bersemangat",
+    "translated": true,
+    "id": 84
+  },
+  {
+    "jmdict_seq": 1369940,
+    "kana": "たずねる",
+    "kanji": "尋ねる",
+    "waller_definition": "bertanya",
+    "translated": true,
+    "id": 85
+  },
+  {
+    "jmdict_seq": 1440660,
+    "kana": "てんらんかい",
+    "kanji": "展覧会",
+    "waller_definition": "pameran",
+    "translated": true,
+    "id": 86
+  },
+  {
+    "jmdict_seq": 1192420,
+    "kana": "かない",
+    "kanji": "家内",
+    "waller_definition": "ibu rumah tangga",
+    "translated": true,
+    "id": 87
+  },
+  {
+    "jmdict_seq": 1310260,
+    "kana": "したく",
+    "kanji": "支度",
+    "waller_definition": "mempersiapkan",
+    "translated": true,
+    "id": 88
+  },
+  {
+    "jmdict_seq": 1450330,
+    "kana": "にげる",
+    "kanji": "逃げる",
+    "waller_definition": "melarikan diri",
+    "translated": true,
+    "id": 89
+  },
+  {
+    "jmdict_seq": 1494860,
+    "kana": "ふべん",
+    "kanji": "不便",
+    "waller_definition": "ketidaknyamanan",
+    "translated": true,
+    "id": 90
+  },
+  {
+    "jmdict_seq": 1426590,
+    "kana": "ちゅうしゃ",
+    "kanji": "注射",
+    "waller_definition": "injeksi",
+    "translated": true,
+    "id": 91
+  },
+  {
+    "jmdict_seq": 1367300,
+    "kana": "じんこう",
+    "kanji": "人口",
+    "waller_definition": "populasi",
+    "translated": true,
+    "id": 92
+  },
+  {
+    "jmdict_seq": 1437450,
+    "kana": "てきとう",
+    "kanji": "適当",
+    "waller_definition": "kesesuaian",
+    "translated": true,
+    "id": 93
+  },
+  {
+    "jmdict_seq": 1352290,
+    "kana": "あがる",
+    "kanji": "上る",
+    "waller_definition": "bangkit",
+    "translated": true,
+    "id": 94
+  },
+  {
+    "jmdict_seq": 1257110,
+    "kana": "かたい",
+    "kanji": "堅い",
+    "waller_definition": "keras",
+    "translated": true,
+    "id": 95
+  },
+  {
+    "jmdict_seq": 1308690,
+    "kana": "しみん",
+    "kanji": "市民",
+    "waller_definition": "warga negara",
+    "translated": true,
+    "id": 96
+  },
+  {
+    "jmdict_seq": 1378520,
+    "kana": "いきる",
+    "kanji": "生きる",
+    "waller_definition": "hidup",
+    "translated": true,
+    "id": 97
+  },
+  {
+    "jmdict_seq": 1289370,
+    "kana": "こんど",
+    "kanji": "今度",
+    "waller_definition": "sekarang, lain kali",
+    "translated": true,
+    "id": 98
+  },
+  {
+    "jmdict_seq": 1179005,
+    "kana": "よごれる",
+    "kanji": "汚れる",
+    "waller_definition": "menjadi kotor",
+    "translated": true,
+    "id": 99
+  },
+  {
+    "jmdict_seq": 1590480,
+    "kana": "かっこう",
+    "kanji": "格好",
+    "waller_definition": "penampilan",
+    "translated": true,
+    "id": 100
+  },
+  {
+    "jmdict_seq": 1588060,
+    "kana": "うけつけ",
+    "kanji": "受付",
+    "waller_definition": "kuitansi",
+    "translated": true,
+    "id": 101
+  },
+  {
+    "jmdict_seq": 1376310,
+    "kana": "ほし",
+    "kanji": "星",
+    "waller_definition": "bintang",
+    "translated": true,
+    "id": 102
+  },
+  {
+    "jmdict_seq": 1291270,
+    "kana": "さしあげる",
+    "kanji": "差し上げる",
+    "waller_definition": "(sopan) memberi",
+    "translated": true,
+    "id": 103
+  },
+  {
+    "jmdict_seq": 1357250,
+    "kana": "うえる",
+    "kanji": "植える",
+    "waller_definition": "menanam, tumbuh",
+    "translated": true,
+    "id": 104
+  },
+  {
+    "jmdict_seq": 1309650,
+    "kana": "ゆび",
+    "kanji": "指",
+    "waller_definition": "jari",
+    "translated": true,
+    "id": 105
+  },
+  {
+    "jmdict_seq": 1516750,
+    "kana": "ほうそう",
+    "kanji": "放送",
+    "waller_definition": "menyiarkan",
+    "translated": true,
+    "id": 106
+  },
+  {
+    "jmdict_seq": 1297110,
+    "kana": "さか",
+    "kanji": "坂",
+    "waller_definition": "lereng, bukit",
+    "translated": true,
+    "id": 107
+  },
+  {
+    "jmdict_seq": 1212670,
+    "kana": "なれる",
+    "kanji": "慣れる",
+    "waller_definition": "menjadi terbiasa",
+    "translated": true,
+    "id": 108
+  },
+  {
+    "jmdict_seq": 1472800,
+    "kana": "せなか",
+    "kanji": "背中",
+    "waller_definition": "bagian belakang tubuh",
+    "translated": true,
+    "id": 109
+  },
+  {
+    "jmdict_seq": 1396840,
+    "kana": "そふ",
+    "kanji": "祖父",
+    "waller_definition": "kakek",
+    "translated": true,
+    "id": 110
+  },
+  {
+    "jmdict_seq": 1002170,
+    "kana": "おじょうさん",
+    "kanji": "お嬢さん",
+    "waller_definition": "wanita muda",
+    "translated": true,
+    "id": 111
+  },
+  {
+    "jmdict_seq": 1159810,
+    "kana": "いがく",
+    "kanji": "医学",
+    "waller_definition": "ilmu kedokteran",
+    "translated": true,
+    "id": 112
+  },
+  {
+    "jmdict_seq": 1347710,
+    "kana": "しょうらい",
+    "kanji": "将来",
+    "waller_definition": "masa depan, prospek",
+    "translated": true,
+    "id": 113
+  },
+  {
+    "jmdict_seq": 1369900,
+    "kana": "ごみ",
+    "kanji": "塵",
+    "waller_definition": "sampah",
+    "translated": true,
+    "id": 114
+  },
+  {
+    "jmdict_seq": 1215230,
+    "kana": "あいだ",
+    "kanji": "間",
+    "waller_definition": "sebuah spasi",
+    "translated": true,
+    "id": 115
+  },
+  {
+    "jmdict_seq": 1251270,
+    "kana": "けいけん",
+    "kanji": "経験",
+    "waller_definition": "mengalami",
+    "translated": true,
+    "id": 116
+  },
+  {
+    "jmdict_seq": 1335440,
+    "kana": "じゅうどう",
+    "kanji": "柔道",
+    "waller_definition": "judo",
+    "translated": true,
+    "id": 117
+  },
+  {
+    "jmdict_seq": 1438770,
+    "kana": "てんきよほう",
+    "kanji": "天気予報",
+    "waller_definition": "ramalan cuaca",
+    "translated": true,
+    "id": 118
+  },
+  {
+    "jmdict_seq": 1449890,
+    "kana": "とうとう",
+    "kanji": "到頭",
+    "waller_definition": "akhirnya",
+    "translated": true,
+    "id": 119
+  },
+  {
+    "jmdict_seq": 1483090,
+    "kana": "かれら",
+    "kanji": "彼ら",
+    "waller_definition": "mereka",
+    "translated": true,
+    "id": 120
+  },
+  {
+    "jmdict_seq": 1597780,
+    "kana": "つかまえる",
+    "kanji": "捕まえる",
+    "waller_definition": "merebut",
+    "translated": true,
+    "id": 121
+  },
+  {
+    "jmdict_seq": 1312350,
+    "kana": "しけん",
+    "kanji": "試験",
+    "waller_definition": "penyelidikan",
+    "translated": true,
+    "id": 122
+  },
+  {
+    "jmdict_seq": 1172870,
+    "kana": "うんてんしゅ",
+    "kanji": "運転手",
+    "waller_definition": "pengemudi",
+    "translated": true,
+    "id": 123
+  },
+  {
+    "jmdict_seq": 1496480,
+    "kana": "おっと",
+    "kanji": "夫",
+    "waller_definition": "suami",
+    "translated": true,
+    "id": 124
+  },
+  {
+    "jmdict_seq": 1484930,
+    "kana": "ひじょうに",
+    "kanji": "非常に",
+    "waller_definition": "sangat",
+    "translated": true,
+    "id": 125
+  },
+  {
+    "jmdict_seq": 1551530,
+    "kana": "たてる",
+    "kanji": "立てる",
+    "waller_definition": "berdiri sesuatu",
+    "translated": true,
+    "id": 126
+  },
+  {
+    "jmdict_seq": 1601810,
+    "kana": "ひげ",
+    "kanji": "髭",
+    "waller_definition": "jenggot",
+    "translated": true,
+    "id": 127
+  },
+  {
+    "jmdict_seq": 1483150,
+    "kana": "かのじょ",
+    "kanji": "彼女",
+    "waller_definition": "dia, pacar",
+    "translated": true,
+    "id": 128
+  },
+  {
+    "jmdict_seq": 1334080,
+    "kana": "じゅうしょ",
+    "kanji": "住所",
+    "waller_definition": "alamat, tempat tinggal",
+    "translated": true,
+    "id": 129
+  },
+  {
+    "jmdict_seq": 1002400,
+    "kana": "おたく",
+    "kanji": "お宅",
+    "waller_definition": "(sopan) rumahmu",
+    "translated": true,
+    "id": 130
+  },
+  {
+    "jmdict_seq": 1312420,
+    "kana": "しあい",
+    "kanji": "試合",
+    "waller_definition": "pertandingan, permainan",
+    "translated": true,
+    "id": 131
+  },
+  {
+    "jmdict_seq": 1357210,
+    "kana": "かざる",
+    "kanji": "飾る",
+    "waller_definition": "menghias",
+    "translated": true,
+    "id": 132
+  },
+  {
+    "jmdict_seq": 1443660,
+    "kana": "でんとう",
+    "kanji": "電灯",
+    "waller_definition": "lampu listrik",
+    "translated": true,
+    "id": 133
+  },
+  {
+    "jmdict_seq": 1605630,
+    "kana": "やわらかい",
+    "kanji": "柔らかい",
+    "waller_definition": "lembut",
+    "translated": true,
+    "id": 134
+  },
+  {
+    "jmdict_seq": 1282260,
+    "kana": "こうぎ",
+    "kanji": "講義",
+    "waller_definition": "kuliah",
+    "translated": true,
+    "id": 135
+  },
+  {
+    "jmdict_seq": 1426680,
+    "kana": "むし",
+    "kanji": "虫",
+    "waller_definition": "serangga",
+    "translated": true,
+    "id": 136
+  },
+  {
+    "jmdict_seq": 1482340,
+    "kana": "ばんぐみ",
+    "kanji": "番組",
+    "waller_definition": "program televisi atau radio",
+    "translated": true,
+    "id": 137
+  },
+  {
+    "jmdict_seq": 1155120,
+    "kana": "いじょう",
+    "kanji": "以上",
+    "waller_definition": "lebih dari itu, ini saja",
+    "translated": true,
+    "id": 138
+  },
+  {
+    "jmdict_seq": 1385910,
+    "kana": "おる",
+    "kanji": "折る",
+    "waller_definition": "memecahkan atau melipat",
+    "translated": true,
+    "id": 139
+  },
+  {
+    "jmdict_seq": 1387240,
+    "kana": "まず",
+    "kanji": "先ず",
+    "waller_definition": "Pertama",
+    "translated": true,
+    "id": 140
+  },
+  {
+    "jmdict_seq": 1283860,
+    "kana": "こうとうがっこう",
+    "kanji": "高等学校",
+    "waller_definition": "sekolah menengah atas",
+    "translated": true,
+    "id": 141
+  },
+  {
+    "jmdict_seq": 1605510,
+    "kana": "やせる",
+    "kanji": "痩せる",
+    "waller_definition": "menjadi kurus",
+    "translated": true,
+    "id": 142
+  },
+  {
+    "jmdict_seq": 1193610,
+    "kana": "ひ",
+    "kanji": "火",
+    "waller_definition": "api",
+    "translated": true,
+    "id": 143
+  },
+  {
+    "jmdict_seq": 1413260,
+    "kana": "だいがくせい",
+    "kanji": "大学生",
+    "waller_definition": "mahasiswa",
+    "translated": true,
+    "id": 144
+  },
+  {
+    "jmdict_seq": 1282770,
+    "kana": "ふりだす",
+    "kanji": "降り出す",
+    "waller_definition": "mulai turun hujan",
+    "translated": true,
+    "id": 145
+  },
+  {
+    "jmdict_seq": 1508750,
+    "kana": "こめ",
+    "kanji": "米",
+    "waller_definition": "nasi mentah",
+    "translated": true,
+    "id": 146
+  },
+  {
+    "jmdict_seq": 1589590,
+    "kana": "おわり",
+    "kanji": "終わり",
+    "waller_definition": "akhir",
+    "translated": true,
+    "id": 147
+  },
+  {
+    "jmdict_seq": 1328090,
+    "kana": "てぶくろ",
+    "kanji": "手袋",
+    "waller_definition": "sarung tangan",
+    "translated": true,
+    "id": 148
+  },
+  {
+    "jmdict_seq": 1348530,
+    "kana": "ことり",
+    "kanji": "小鳥",
+    "waller_definition": "burung kecil",
+    "translated": true,
+    "id": 149
+  },
+  {
+    "jmdict_seq": 1454180,
+    "kana": "どうぐ",
+    "kanji": "道具",
+    "waller_definition": "alat, sarana",
+    "translated": true,
+    "id": 150
+  },
+  {
+    "jmdict_seq": 1601650,
+    "kana": "ひきだし",
+    "kanji": "引き出し",
+    "waller_definition": "laci, menggambar keluar",
+    "translated": true,
+    "id": 151
+  },
+  {
+    "jmdict_seq": 1486460,
+    "kana": "びじゅつかん",
+    "kanji": "美術館",
+    "waller_definition": "galeri seni",
+    "translated": true,
+    "id": 152
+  },
+  {
+    "jmdict_seq": 1433030,
+    "kana": "とおる",
+    "kanji": "通る",
+    "waller_definition": "melewati",
+    "translated": true,
+    "id": 153
+  },
+  {
+    "jmdict_seq": 1599340,
+    "kana": "どろぼう",
+    "kanji": "泥棒",
+    "waller_definition": "maling",
+    "translated": true,
+    "id": 154
+  },
+  {
+    "jmdict_seq": 1382370,
+    "kana": "むかし",
+    "kanji": "昔",
+    "waller_definition": "masa lalu, mantan",
+    "translated": true,
+    "id": 155
+  },
+  {
+    "jmdict_seq": 1385920,
+    "kana": "おれる",
+    "kanji": "折れる",
+    "waller_definition": "pecah atau terlipat",
+    "translated": true,
+    "id": 156
+  },
+  {
+    "jmdict_seq": 1542070,
+    "kana": "あそび",
+    "kanji": "遊び",
+    "waller_definition": "bermain",
+    "translated": true,
+    "id": 157
+  },
+  {
+    "jmdict_seq": 1594110,
+    "kana": "しかた",
+    "kanji": "仕方",
+    "waller_definition": "metode",
+    "translated": true,
+    "id": 158
+  },
+  {
+    "jmdict_seq": 1584660,
+    "kana": "あす",
+    "kanji": "明日",
+    "waller_definition": "besok",
+    "translated": true,
+    "id": 159
+  },
+  {
+    "jmdict_seq": 1589110,
+    "kana": "おしいれ",
+    "kanji": "押し入れ",
+    "waller_definition": "lemari",
+    "translated": true,
+    "id": 160
+  },
+  {
+    "jmdict_seq": 1423650,
+    "kana": "ちゅうがっこう",
+    "kanji": "中学校",
+    "waller_definition": "sekolah menengah pertama, sekolah menengah pertama",
+    "translated": true,
+    "id": 161
+  },
+  {
+    "jmdict_seq": 1416700,
+    "kana": "たな",
+    "kanji": "棚",
+    "waller_definition": "rak",
+    "translated": true,
+    "id": 162
+  },
+  {
+    "jmdict_seq": 1254180,
+    "kana": "きめる",
+    "kanji": "決める",
+    "waller_definition": "memutuskan",
+    "translated": true,
+    "id": 163
+  },
+  {
+    "jmdict_seq": 1199890,
+    "kana": "こわす",
+    "kanji": "壊す",
+    "waller_definition": "istirahat",
+    "translated": true,
+    "id": 164
+  },
+  {
+    "jmdict_seq": 1374300,
+    "kana": "せわ",
+    "kanji": "世話",
+    "waller_definition": "menjaga",
+    "translated": true,
+    "id": 165
+  },
+  {
+    "jmdict_seq": 1310670,
+    "kana": "とめる",
+    "kanji": "止める",
+    "waller_definition": "menghentikan sesuatu",
+    "translated": true,
+    "id": 166
+  },
+  {
+    "jmdict_seq": 1477950,
+    "kana": "かみ",
+    "kanji": "髪",
+    "waller_definition": "rambut",
+    "translated": true,
+    "id": 167
+  },
+  {
+    "jmdict_seq": 1457210,
+    "kana": "とどける",
+    "kanji": "届ける",
+    "waller_definition": "mencapai",
+    "translated": true,
+    "id": 168
+  },
+  {
+    "jmdict_seq": 1199900,
+    "kana": "こわれる",
+    "kanji": "壊れる",
+    "waller_definition": "dipatahkan",
+    "translated": true,
+    "id": 169
+  },
+  {
+    "jmdict_seq": 1200220,
+    "kana": "けが",
+    "kanji": "怪我",
+    "waller_definition": "melukai",
+    "translated": true,
+    "id": 170
+  },
+  {
+    "jmdict_seq": 1388410,
+    "kana": "せんぱい",
+    "kanji": "先輩",
+    "waller_definition": "senior",
+    "translated": true,
+    "id": 171
+  },
+  {
+    "jmdict_seq": 1596930,
+    "kana": "たしか",
+    "kanji": "確か",
+    "waller_definition": "pasti",
+    "translated": true,
+    "id": 172
+  },
+  {
+    "jmdict_seq": 1505120,
+    "kana": "ぶんか",
+    "kanji": "文化",
+    "waller_definition": "budaya",
+    "translated": true,
+    "id": 173
+  },
+  {
+    "jmdict_seq": 1593670,
+    "kana": "さがす",
+    "kanji": "探す",
+    "waller_definition": "mencari",
+    "translated": true,
+    "id": 174
+  },
+  {
+    "jmdict_seq": 1576900,
+    "kana": "おと",
+    "kanji": "音",
+    "waller_definition": "suara, catatan",
+    "translated": true,
+    "id": 175
+  },
+  {
+    "jmdict_seq": 1405790,
+    "kana": "つづく",
+    "kanji": "続く",
+    "waller_definition": "dilanjutkan",
+    "translated": true,
+    "id": 176
+  },
+  {
+    "jmdict_seq": 1529390,
+    "kana": "ねむる",
+    "kanji": "眠る",
+    "waller_definition": "tidur",
+    "translated": true,
+    "id": 177
+  },
+  {
+    "jmdict_seq": 1441390,
+    "kana": "てん",
+    "kanji": "点",
+    "waller_definition": "titik, titik",
+    "translated": true,
+    "id": 178
+  },
+  {
+    "jmdict_seq": 1347870,
+    "kana": "しょうがっこう",
+    "kanji": "小学校",
+    "waller_definition": "sekolah dasar",
+    "translated": true,
+    "id": 179
+  },
+  {
+    "jmdict_seq": 1421900,
+    "kana": "いたす",
+    "kanji": "致す",
+    "waller_definition": "(rendah hati) untuk melakukan",
+    "translated": true,
+    "id": 180
+  },
+  {
+    "jmdict_seq": 1208640,
+    "kana": "すべる",
+    "kanji": "滑る",
+    "waller_definition": "meluncur, untuk tergelincir",
+    "translated": true,
+    "id": 181
+  },
+  {
+    "jmdict_seq": 1382980,
+    "kana": "つもり",
+    "kanji": "積もり",
+    "waller_definition": "maksud",
+    "translated": true,
+    "id": 182
+  },
+  {
+    "jmdict_seq": 1234140,
+    "kana": "きょうそう",
+    "kanji": "競争",
+    "waller_definition": "kompetisi",
+    "translated": true,
+    "id": 183
+  },
+  {
+    "jmdict_seq": 1293810,
+    "kana": "さいご",
+    "kanji": "最後",
+    "waller_definition": "terakhir, akhir",
+    "translated": true,
+    "id": 184
+  },
+  {
+    "jmdict_seq": 1467710,
+    "kana": "ねつ",
+    "kanji": "熱",
+    "waller_definition": "demam",
+    "translated": true,
+    "id": 185
+  },
+  {
+    "jmdict_seq": 1356750,
+    "kana": "たたみ",
+    "kanji": "畳",
+    "waller_definition": "Tikar jerami Jepang",
+    "translated": true,
+    "id": 186
+  },
+  {
+    "jmdict_seq": 1391780,
+    "kana": "せん",
+    "kanji": "線",
+    "waller_definition": "garis",
+    "translated": true,
+    "id": 187
+  },
+  {
+    "jmdict_seq": 1599390,
+    "kana": "なおす",
+    "kanji": "直す",
+    "waller_definition": "memperbaiki, untuk memperbaiki",
+    "translated": true,
+    "id": 188
+  },
+  {
+    "jmdict_seq": 1184170,
+    "kana": "さげる",
+    "kanji": "下げる",
+    "waller_definition": "menggantung, untuk menurunkan, untuk bergerak kembali",
+    "translated": true,
+    "id": 189
+  },
+  {
+    "jmdict_seq": 1411300,
+    "kana": "たいいん",
+    "kanji": "退院",
+    "waller_definition": "meninggalkan rumah sakit",
+    "translated": true,
+    "id": 190
+  },
+  {
+    "jmdict_seq": 1612770,
+    "kana": "おいわい",
+    "kanji": "お祝い",
+    "waller_definition": "selamat",
+    "translated": true,
+    "id": 191
+  },
+  {
+    "jmdict_seq": 1395620,
+    "kana": "ぜんぜん",
+    "kanji": "全然",
+    "waller_definition": "tidak seluruhnya (digunakan dalam kalimat negatif)",
+    "translated": true,
+    "id": 192
+  },
+  {
+    "jmdict_seq": 1474850,
+    "kana": "とまる",
+    "kanji": "泊まる",
+    "waller_definition": "menginap di",
+    "translated": true,
+    "id": 193
+  },
+  {
+    "jmdict_seq": 1413940,
+    "kana": "だいじ",
+    "kanji": "大事",
+    "waller_definition": "hal yang penting, berharga, dan serius",
+    "translated": true,
+    "id": 194
+  },
+  {
+    "jmdict_seq": 1255060,
+    "kana": "ち",
+    "kanji": "血",
+    "waller_definition": "darah",
+    "translated": true,
+    "id": 195
+  },
+  {
+    "jmdict_seq": 1222700,
+    "kana": "きしゃ",
+    "kanji": "汽車",
+    "waller_definition": "kereta uap",
+    "translated": true,
+    "id": 196
+  },
+  {
+    "jmdict_seq": 1477170,
+    "kana": "はつおん",
+    "kanji": "発音",
+    "waller_definition": "pengucapan",
+    "translated": true,
+    "id": 197
+  },
+  {
+    "jmdict_seq": 1599420,
+    "kana": "なかなか",
+    "kanji": "中々",
+    "waller_definition": "sangat",
+    "translated": true,
+    "id": 198
+  },
+  {
+    "jmdict_seq": 1455280,
+    "kana": "とくべつ",
+    "kanji": "特別",
+    "waller_definition": "spesial",
+    "translated": true,
+    "id": 199
+  },
+  {
+    "jmdict_seq": 1510640,
+    "kana": "へん",
+    "kanji": "変",
+    "waller_definition": "aneh",
+    "translated": true,
+    "id": 200
+  },
+  {
+    "jmdict_seq": 1463770,
+    "kana": "ひ",
+    "kanji": "日",
+    "waller_definition": "hari, matahari",
+    "translated": true,
+    "id": 201
+  },
+  {
+    "jmdict_seq": 1590770,
+    "kana": "かわり",
+    "kanji": "代わり",
+    "waller_definition": "pengganti, alternatif",
+    "translated": true,
+    "id": 202
+  },
+  {
+    "jmdict_seq": 1322700,
+    "kana": "しゃかい",
+    "kanji": "社会",
+    "waller_definition": "masyarakat, publik",
+    "translated": true,
+    "id": 203
+  },
+  {
+    "jmdict_seq": 1511790,
+    "kana": "かたづける",
+    "kanji": "片付ける",
+    "waller_definition": "merapikan",
+    "translated": true,
+    "id": 204
+  },
+  {
+    "jmdict_seq": 1218760,
+    "kana": "よろこぶ",
+    "kanji": "喜ぶ",
+    "waller_definition": "menjadi senang",
+    "translated": true,
+    "id": 205
+  },
+  {
+    "jmdict_seq": 1451490,
+    "kana": "どうぶつえん",
+    "kanji": "動物園",
+    "waller_definition": "kebun binatang",
+    "translated": true,
+    "id": 206
+  },
+  {
+    "jmdict_seq": 1215330,
+    "kana": "まちがえる",
+    "kanji": "間違える",
+    "waller_definition": "membuat kesalahan",
+    "translated": true,
+    "id": 207
+  },
+  {
+    "jmdict_seq": 1254130,
+    "kana": "けっして",
+    "kanji": "決して",
+    "waller_definition": "tidak pernah",
+    "translated": true,
+    "id": 208
+  },
+  {
+    "jmdict_seq": 1543240,
+    "kana": "よてい",
+    "kanji": "予定",
+    "waller_definition": "pengaturan",
+    "translated": true,
+    "id": 209
+  },
+  {
+    "jmdict_seq": 1421540,
+    "kana": "ちり",
+    "kanji": "地理",
+    "waller_definition": "geografi",
+    "translated": true,
+    "id": 210
+  },
+  {
+    "jmdict_seq": 1345250,
+    "kana": "じょせい",
+    "kanji": "女性",
+    "waller_definition": "wanita",
+    "translated": true,
+    "id": 211
+  },
+  {
+    "jmdict_seq": 1357980,
+    "kana": "さわる",
+    "kanji": "触る",
+    "waller_definition": "menyentuh",
+    "translated": true,
+    "id": 212
+  },
+  {
+    "jmdict_seq": 1532910,
+    "kana": "なる",
+    "kanji": "鳴る",
+    "waller_definition": "berbunyi",
+    "translated": true,
+    "id": 213
+  },
+  {
+    "jmdict_seq": 1440670,
+    "kana": "てんいん",
+    "kanji": "店員",
+    "waller_definition": "asisten toko",
+    "translated": true,
+    "id": 214
+  },
+  {
+    "jmdict_seq": 1362400,
+    "kana": "しんぶんしゃ",
+    "kanji": "新聞社",
+    "waller_definition": "perusahaan surat kabar",
+    "translated": true,
+    "id": 215
+  },
+  {
+    "jmdict_seq": 1365250,
+    "kana": "しんせつ",
+    "kanji": "親切",
+    "waller_definition": "kebaikan",
+    "translated": true,
+    "id": 216
+  },
+  {
+    "jmdict_seq": 1207250,
+    "kana": "たのしみ",
+    "kanji": "楽しみ",
+    "waller_definition": "sukacita",
+    "translated": true,
+    "id": 217
+  },
+  {
+    "jmdict_seq": 1499230,
+    "kana": "ぶどう",
+    "kanji": "葡萄",
+    "waller_definition": "anggur",
+    "translated": true,
+    "id": 218
+  },
+  {
+    "jmdict_seq": 1604290,
+    "kana": "まわり",
+    "kanji": "周り",
+    "waller_definition": "lingkungan",
+    "translated": true,
+    "id": 219
+  },
+  {
+    "jmdict_seq": 1445790,
+    "kana": "たおれる",
+    "kanji": "倒れる",
+    "waller_definition": "mogok",
+    "translated": true,
+    "id": 220
+  },
+  {
+    "jmdict_seq": 1447000,
+    "kana": "なげる",
+    "kanji": "投げる",
+    "waller_definition": "membuang atau membuang",
+    "translated": true,
+    "id": 221
+  },
+  {
+    "jmdict_seq": 1604300,
+    "kana": "まわる",
+    "kanji": "回る",
+    "waller_definition": "berkeliling",
+    "translated": true,
+    "id": 222
+  },
+  {
+    "jmdict_seq": 1390800,
+    "kana": "あさい",
+    "kanji": "浅い",
+    "waller_definition": "dangkal, dangkal",
+    "translated": true,
+    "id": 223
+  },
+  {
+    "jmdict_seq": 1314600,
+    "kana": "にる",
+    "kanji": "似る",
+    "waller_definition": "menjadi serupa",
+    "translated": true,
+    "id": 224
+  },
+  {
+    "jmdict_seq": 1198880,
+    "kana": "かいわ",
+    "kanji": "会話",
+    "waller_definition": "percakapan",
+    "translated": true,
+    "id": 225
+  },
+  {
+    "jmdict_seq": 1539040,
+    "kana": "やさしい",
+    "kanji": "優しい",
+    "waller_definition": "baik",
+    "translated": true,
+    "id": 226
+  },
+  {
+    "jmdict_seq": 1293700,
+    "kana": "もっとも",
+    "kanji": "最も",
+    "waller_definition": "sangat",
+    "translated": true,
+    "id": 227
+  },
+  {
+    "jmdict_seq": 1209240,
+    "kana": "かむ",
+    "kanji": "噛む",
+    "waller_definition": "menggigit, mengunyah",
+    "translated": true,
+    "id": 228
+  },
+  {
+    "jmdict_seq": 1379750,
+    "kana": "さかん",
+    "kanji": "盛ん",
+    "waller_definition": "popularitas, makmur",
+    "translated": true,
+    "id": 229
+  },
+  {
+    "jmdict_seq": 1365040,
+    "kana": "おや",
+    "kanji": "親",
+    "waller_definition": "orang tua",
+    "translated": true,
+    "id": 230
+  },
+  {
+    "jmdict_seq": 1556370,
+    "kana": "たとえば",
+    "kanji": "例えば",
+    "waller_definition": "Misalnya",
+    "translated": true,
+    "id": 231
+  },
+  {
+    "jmdict_seq": 1333550,
+    "kana": "あつまる",
+    "kanji": "集る",
+    "waller_definition": "berkumpul",
+    "translated": true,
+    "id": 232
+  },
+  {
+    "jmdict_seq": 1414470,
+    "kana": "だいたい",
+    "kanji": "大体",
+    "waller_definition": "umumnya",
+    "translated": true,
+    "id": 233
+  },
+  {
+    "jmdict_seq": 1219680,
+    "kana": "よる",
+    "kanji": "寄る",
+    "waller_definition": "dikunjungi",
+    "translated": true,
+    "id": 234
+  },
+  {
+    "jmdict_seq": 1272820,
+    "kana": "ひかる",
+    "kanji": "光る",
+    "waller_definition": "bersinar, berkilauan",
+    "translated": true,
+    "id": 235
+  },
+  {
+    "jmdict_seq": 1270390,
+    "kana": "ごしゅじん",
+    "kanji": "御主人",
+    "waller_definition": "(terhormat) suamimu",
+    "translated": true,
+    "id": 236
+  },
+  {
+    "jmdict_seq": 1401910,
+    "kana": "くさ",
+    "kanji": "草",
+    "waller_definition": "rumput",
+    "translated": true,
+    "id": 237
+  },
+  {
+    "jmdict_seq": 1295530,
+    "kana": "こまかい",
+    "kanji": "細かい",
+    "waller_definition": "kecil, oke",
+    "translated": true,
+    "id": 238
+  },
+  {
+    "jmdict_seq": 1198660,
+    "kana": "かいじょう",
+    "kanji": "会場",
+    "waller_definition": "balai pertemuan atau tempat pertemuan",
+    "translated": true,
+    "id": 239
+  },
+  {
+    "jmdict_seq": 1548550,
+    "kana": "おちる",
+    "kanji": "落る",
+    "waller_definition": "jatuh atau terjatuh",
+    "translated": true,
+    "id": 240
+  },
+  {
+    "jmdict_seq": 1374550,
+    "kana": "すごい",
+    "kanji": "凄い",
+    "waller_definition": "hebat",
+    "translated": true,
+    "id": 241
+  },
+  {
+    "jmdict_seq": 1322320,
+    "kana": "すてる",
+    "kanji": "捨てる",
+    "waller_definition": "membuang",
+    "translated": true,
+    "id": 242
+  },
+  {
+    "jmdict_seq": 1355810,
+    "kana": "ばあい",
+    "kanji": "場合",
+    "waller_definition": "situasi",
+    "translated": true,
+    "id": 243
+  },
+  {
+    "jmdict_seq": 1223021,
+    "kana": "きそく",
+    "kanji": "規則",
+    "waller_definition": "peraturan",
+    "translated": true,
+    "id": 244
+  },
+  {
+    "jmdict_seq": 1588320,
+    "kana": "うつす",
+    "kanji": "写す",
+    "waller_definition": "menyalin atau memotret",
+    "translated": true,
+    "id": 245
+  },
+  {
+    "jmdict_seq": 1177820,
+    "kana": "とおく",
+    "kanji": "遠く",
+    "waller_definition": "jauh",
+    "translated": true,
+    "id": 246
+  },
+  {
+    "jmdict_seq": 1284430,
+    "kana": "あう",
+    "kanji": "合う",
+    "waller_definition": "mencocokkan",
+    "translated": true,
+    "id": 247
+  },
+  {
+    "jmdict_seq": 1554010,
+    "kana": "りょうほう",
+    "kanji": "両方",
+    "waller_definition": "kedua sisi",
+    "translated": true,
+    "id": 248
+  },
+  {
+    "jmdict_seq": 1449530,
+    "kana": "こたえ",
+    "kanji": "答",
+    "waller_definition": "tanggapan",
+    "translated": true,
+    "id": 249
+  },
+  {
+    "jmdict_seq": 1185290,
+    "kana": "げしゅく",
+    "kanji": "下宿",
+    "waller_definition": "penginapan",
+    "translated": true,
+    "id": 250
+  },
+  {
+    "jmdict_seq": 1465720,
+    "kana": "にゅういん",
+    "kanji": "入院",
+    "waller_definition": "dirawat di rumah sakit",
+    "translated": true,
+    "id": 251
+  },
+  {
+    "jmdict_seq": 1267280,
+    "kana": "みずうみ",
+    "kanji": "湖",
+    "waller_definition": "danau",
+    "translated": true,
+    "id": 252
+  },
+  {
+    "jmdict_seq": 1372980,
+    "kana": "すうがく",
+    "kanji": "数学",
+    "waller_definition": "matematika, aritmatika",
+    "translated": true,
+    "id": 253
+  },
+  {
+    "jmdict_seq": 1245470,
+    "kana": "くうき",
+    "kanji": "空気",
+    "waller_definition": "udara, atmosfer",
+    "translated": true,
+    "id": 254
+  },
+  {
+    "jmdict_seq": 1599800,
+    "kana": "にかいだて",
+    "kanji": "二階建て",
+    "waller_definition": "dua lantai",
+    "translated": true,
+    "id": 255
+  },
+  {
+    "jmdict_seq": 1579720,
+    "kana": "さびしい",
+    "kanji": "寂しい",
+    "waller_definition": "kesepian",
+    "translated": true,
+    "id": 256
+  },
+  {
+    "jmdict_seq": 1538330,
+    "kana": "わけ",
+    "kanji": "訳",
+    "waller_definition": "maksudnya, alasan",
+    "translated": true,
+    "id": 257
+  },
+  {
+    "jmdict_seq": 1363090,
+    "kana": "もうす",
+    "kanji": "申す",
+    "waller_definition": "(rendah hati) dipanggil, mengatakan",
+    "translated": true,
+    "id": 258
+  },
+  {
+    "jmdict_seq": 1157080,
+    "kana": "ため",
+    "kanji": "為",
+    "waller_definition": "untuk",
+    "translated": true,
+    "id": 259
+  },
+  {
+    "jmdict_seq": 1155060,
+    "kana": "いか",
+    "kanji": "以下",
+    "waller_definition": "kurang dari",
+    "translated": true,
+    "id": 260
+  },
+  {
+    "jmdict_seq": 1486360,
+    "kana": "うつくしい",
+    "kanji": "美しい",
+    "waller_definition": "cantik",
+    "translated": true,
+    "id": 261
+  },
+  {
+    "jmdict_seq": 1304680,
+    "kana": "ざんねん",
+    "kanji": "残念",
+    "waller_definition": "kekecewaan",
+    "translated": true,
+    "id": 262
+  },
+  {
+    "jmdict_seq": 1448580,
+    "kana": "ゆ",
+    "kanji": "湯",
+    "waller_definition": "air panas",
+    "translated": true,
+    "id": 263
+  },
+  {
+    "jmdict_seq": 1529330,
+    "kana": "ねむい",
+    "kanji": "眠い",
+    "waller_definition": "mengantuk",
+    "translated": true,
+    "id": 264
+  },
+  {
+    "jmdict_seq": 1302070,
+    "kana": "まいる",
+    "kanji": "参る",
+    "waller_definition": "(rendah hati) untuk pergi, untuk datang",
+    "translated": true,
+    "id": 265
+  },
+  {
+    "jmdict_seq": 1556630,
+    "kana": "ひえる",
+    "kanji": "冷える",
+    "waller_definition": "menjadi dingin",
+    "translated": true,
+    "id": 266
+  },
+  {
+    "jmdict_seq": 1431850,
+    "kana": "めずらしい",
+    "kanji": "珍しい",
+    "waller_definition": "langka",
+    "translated": true,
+    "id": 267
+  },
+  {
+    "jmdict_seq": 1534870,
+    "kana": "もめん",
+    "kanji": "木綿",
+    "waller_definition": "kapas",
+    "translated": true,
+    "id": 268
+  },
+  {
+    "jmdict_seq": 1550190,
+    "kana": "うら",
+    "kanji": "裏",
+    "waller_definition": "sisi sebaliknya",
+    "translated": true,
+    "id": 269
+  },
+  {
+    "jmdict_seq": 1487400,
+    "kana": "かならず",
+    "kanji": "必ず",
+    "waller_definition": "tentu saja, tentu saja",
+    "translated": true,
+    "id": 270
+  },
+  {
+    "jmdict_seq": 1350080,
+    "kana": "けしゴム",
+    "kanji": "消しゴム",
+    "waller_definition": "penghapus",
+    "translated": true,
+    "id": 271
+  },
+  {
+    "jmdict_seq": 1202150,
+    "kana": "みな",
+    "kanji": "皆",
+    "waller_definition": "semua orang",
+    "translated": true,
+    "id": 272
+  },
+  {
+    "jmdict_seq": 1489340,
+    "kana": "おもて",
+    "kanji": "表",
+    "waller_definition": "bagian depan",
+    "translated": true,
+    "id": 273
+  },
+  {
+    "jmdict_seq": 1463930,
+    "kana": "にっき",
+    "kanji": "日記",
+    "waller_definition": "jurnal",
+    "translated": true,
+    "id": 274
+  },
+  {
+    "jmdict_seq": 1451210,
+    "kana": "うごく",
+    "kanji": "動く",
+    "waller_definition": "bergerak",
+    "translated": true,
+    "id": 275
+  },
+  {
+    "jmdict_seq": 1526960,
+    "kana": "あじ",
+    "kanji": "味",
+    "waller_definition": "rasa",
+    "translated": true,
+    "id": 276
+  },
+  {
+    "jmdict_seq": 1362490,
+    "kana": "もり",
+    "kanji": "森",
+    "waller_definition": "hutan",
+    "translated": true,
+    "id": 277
+  },
+  {
+    "jmdict_seq": 1442750,
+    "kana": "いなか",
+    "kanji": "田舎",
+    "waller_definition": "pedesaan",
+    "translated": true,
+    "id": 278
+  },
+  {
+    "jmdict_seq": 1222770,
+    "kana": "いのる",
+    "kanji": "祈る",
+    "waller_definition": "berdoa",
+    "translated": true,
+    "id": 279
+  },
+  {
+    "jmdict_seq": 1246440,
+    "kana": "すみ",
+    "kanji": "隅",
+    "waller_definition": "sudut, sudut",
+    "translated": true,
+    "id": 280
+  },
+  {
+    "jmdict_seq": 1220800,
+    "kana": "きかい",
+    "kanji": "機会",
+    "waller_definition": "peluang",
+    "translated": true,
+    "id": 281
+  },
+  {
+    "jmdict_seq": 1229840,
+    "kana": "なく",
+    "kanji": "泣く",
+    "waller_definition": "menangis",
+    "translated": true,
+    "id": 282
+  },
+  {
+    "jmdict_seq": 1510650,
+    "kana": "かえる",
+    "kanji": "変える",
+    "waller_definition": "berubah",
+    "translated": true,
+    "id": 283
+  },
+  {
+    "jmdict_seq": 1218560,
+    "kana": "きけん",
+    "kanji": "危険",
+    "waller_definition": "bahaya",
+    "translated": true,
+    "id": 284
+  },
+  {
+    "jmdict_seq": 1260000,
+    "kana": "けんぶつ",
+    "kanji": "見物",
+    "waller_definition": "tamasya",
+    "translated": true,
+    "id": 285
+  },
+  {
+    "jmdict_seq": 1326830,
+    "kana": "とりかえる",
+    "kanji": "取り替える",
+    "waller_definition": "bertukar",
+    "translated": true,
+    "id": 286
+  },
+  {
+    "jmdict_seq": 1602800,
+    "kana": "ふね",
+    "kanji": "舟",
+    "waller_definition": "mengirimkan",
+    "translated": true,
+    "id": 287
+  },
+  {
+    "jmdict_seq": 1155090,
+    "kana": "いがい",
+    "kanji": "以外",
+    "waller_definition": "dengan pengecualian",
+    "translated": true,
+    "id": 288
+  },
+  {
+    "jmdict_seq": 1404740,
+    "kana": "たりる",
+    "kanji": "足りる",
+    "waller_definition": "menjadi cukup",
+    "translated": true,
+    "id": 289
+  },
+  {
+    "jmdict_seq": 1529550,
+    "kana": "なくなる",
+    "kanji": "無くなる",
+    "waller_definition": "menghilang, tersesat",
+    "translated": true,
+    "id": 290
+  },
+  {
+    "jmdict_seq": 1339460,
+    "kana": "しゅっせき",
+    "kanji": "出席",
+    "waller_definition": "menghadiri",
+    "translated": true,
+    "id": 291
+  },
+  {
+    "jmdict_seq": 1165670,
+    "kana": "いっぱい",
+    "kanji": "一杯",
+    "waller_definition": "penuh",
+    "translated": true,
+    "id": 292
+  },
+  {
+    "jmdict_seq": 2429350,
+    "kana": "おかねもち",
+    "kanji": "お金持ち",
+    "waller_definition": "orang kaya",
+    "translated": true,
+    "id": 293
+  },
+  {
+    "jmdict_seq": 1335080,
+    "kana": "じゅうぶん",
+    "kanji": "十分",
+    "waller_definition": "cukup",
+    "translated": true,
+    "id": 294
+  },
+  {
+    "jmdict_seq": 1480670,
+    "kana": "はんたい",
+    "kanji": "反対",
+    "waller_definition": "oposisi",
+    "translated": true,
+    "id": 295
+  },
+  {
+    "jmdict_seq": 1307550,
+    "kana": "はじめる",
+    "kanji": "始める",
+    "waller_definition": "memulai",
+    "translated": true,
+    "id": 296
+  },
+  {
+    "jmdict_seq": 1514960,
+    "kana": "くれる",
+    "kanji": "暮れる",
+    "waller_definition": "menjadi gelap, untuk berakhir",
+    "translated": true,
+    "id": 297
+  },
+  {
+    "jmdict_seq": 1154860,
+    "kana": "あんない",
+    "kanji": "案内",
+    "waller_definition": "membimbing",
+    "translated": true,
+    "id": 298
+  },
+  {
+    "jmdict_seq": 1362950,
+    "kana": "もうしあげる",
+    "kanji": "申し上げる",
+    "waller_definition": "(rendah hati) untuk mengatakan, untuk memberitahu",
+    "translated": true,
+    "id": 299
+  },
+  {
+    "jmdict_seq": 1286400,
+    "kana": "こくさい",
+    "kanji": "国際",
+    "waller_definition": "internasional",
+    "translated": true,
+    "id": 300
+  },
+  {
+    "jmdict_seq": 1309260,
+    "kana": "おもいだす",
+    "kanji": "思い出す",
+    "waller_definition": "diingat",
+    "translated": true,
+    "id": 301
+  },
+  {
+    "jmdict_seq": 1529410,
+    "kana": "ゆめ",
+    "kanji": "夢",
+    "waller_definition": "mimpi",
+    "translated": true,
+    "id": 302
+  },
+  {
+    "jmdict_seq": 1604800,
+    "kana": "むかう",
+    "kanji": "向かう",
+    "waller_definition": "menghadapi",
+    "translated": true,
+    "id": 303
+  },
+  {
+    "jmdict_seq": 1193950,
+    "kana": "かじ",
+    "kanji": "火事",
+    "waller_definition": "api",
+    "translated": true,
+    "id": 304
+  },
+  {
+    "jmdict_seq": 1420410,
+    "kana": "しらせる",
+    "kanji": "知らせる",
+    "waller_definition": "memberi tahu",
+    "translated": true,
+    "id": 305
+  },
+  {
+    "jmdict_seq": 1360320,
+    "kana": "ねぼう",
+    "kanji": "寝坊",
+    "waller_definition": "tidur larut malam",
+    "translated": true,
+    "id": 306
+  },
+  {
+    "jmdict_seq": 1250220,
+    "kana": "かたち",
+    "kanji": "形",
+    "waller_definition": "membentuk",
+    "translated": true,
+    "id": 307
+  },
+  {
+    "jmdict_seq": 1293780,
+    "kana": "さいきん",
+    "kanji": "最近",
+    "waller_definition": "terbaru, saat ini",
+    "translated": true,
+    "id": 308
+  },
+  {
+    "jmdict_seq": 1310460,
+    "kana": "うまい",
+    "kanji": "上手い",
+    "waller_definition": "lezat",
+    "translated": true,
+    "id": 309
+  },
+  {
+    "jmdict_seq": 1242970,
+    "kana": "かねもち",
+    "kanji": "金持ち",
+    "waller_definition": "orang kaya",
+    "translated": true,
+    "id": 310
+  },
+  {
+    "jmdict_seq": 1527040,
+    "kana": "みそ",
+    "kanji": "味噌",
+    "waller_definition": "pasta kacang",
+    "translated": true,
+    "id": 311
+  },
+  {
+    "jmdict_seq": 1378860,
+    "kana": "せいかつ",
+    "kanji": "生活",
+    "waller_definition": "hidup",
+    "translated": true,
+    "id": 312
+  },
+  {
+    "jmdict_seq": 1586270,
+    "kana": "あく",
+    "kanji": "空く",
+    "waller_definition": "membuka, menjadi kosong",
+    "translated": true,
+    "id": 313
+  },
+  {
+    "jmdict_seq": 1308090,
+    "kana": "し",
+    "kanji": "市",
+    "waller_definition": "kota",
+    "translated": true,
+    "id": 314
+  },
+  {
+    "jmdict_seq": 1310640,
+    "kana": "やむ",
+    "kanji": "止む",
+    "waller_definition": "berhenti",
+    "translated": true,
+    "id": 315
+  },
+  {
+    "jmdict_seq": 1333090,
+    "kana": "しゅうかん",
+    "kanji": "習慣",
+    "waller_definition": "adat, sopan santun",
+    "translated": true,
+    "id": 316
+  },
+  {
+    "jmdict_seq": 1490670,
+    "kana": "しなもの",
+    "kanji": "品物",
+    "waller_definition": "barang-barang",
+    "translated": true,
+    "id": 317
+  },
+  {
+    "jmdict_seq": 1194660,
+    "kana": "はなみ",
+    "kanji": "花見",
+    "waller_definition": "melihat bunga sakura",
+    "translated": true,
+    "id": 318
+  },
+  {
+    "jmdict_seq": 1538130,
+    "kana": "やくそく",
+    "kanji": "約束",
+    "waller_definition": "janji",
+    "translated": true,
+    "id": 319
+  },
+  {
+    "jmdict_seq": 1378990,
+    "kana": "せいさん",
+    "kanji": "生産",
+    "waller_definition": "menghasilkan",
+    "translated": true,
+    "id": 320
+  },
+  {
+    "jmdict_seq": 1160570,
+    "kana": "そだてる",
+    "kanji": "育てる",
+    "waller_definition": "ke belakang, untuk membesarkan",
+    "translated": true,
+    "id": 321
+  },
+  {
+    "jmdict_seq": 1444980,
+    "kana": "つごう",
+    "kanji": "都合",
+    "waller_definition": "keadaan, kenyamanan",
+    "translated": true,
+    "id": 322
+  },
+  {
+    "jmdict_seq": 1589260,
+    "kana": "おとす",
+    "kanji": "落す",
+    "waller_definition": "menjatuhkan",
+    "translated": true,
+    "id": 323
+  },
+  {
+    "jmdict_seq": 1604550,
+    "kana": "みつかる",
+    "kanji": "見つかる",
+    "waller_definition": "ditemukan",
+    "translated": true,
+    "id": 324
+  },
+  {
+    "jmdict_seq": 1436510,
+    "kana": "ほど",
+    "kanji": "程",
+    "waller_definition": "cakupan",
+    "translated": true,
+    "id": 325
+  },
+  {
+    "jmdict_seq": 1250870,
+    "kana": "けしき",
+    "kanji": "景色",
+    "waller_definition": "adegan, lanskap",
+    "translated": true,
+    "id": 326
+  },
+  {
+    "jmdict_seq": 1261190,
+    "kana": "げんいん",
+    "kanji": "原因",
+    "waller_definition": "penyebab, sumber",
+    "translated": true,
+    "id": 327
+  },
+  {
+    "jmdict_seq": 1535880,
+    "kana": "もどる",
+    "kanji": "戻る",
+    "waller_definition": "kembali",
+    "translated": true,
+    "id": 328
+  },
+  {
+    "jmdict_seq": 1172830,
+    "kana": "うんてん",
+    "kanji": "運転",
+    "waller_definition": "mengemudi",
+    "translated": true,
+    "id": 329
+  },
+  {
+    "jmdict_seq": 1156530,
+    "kana": "いけん",
+    "kanji": "意見",
+    "waller_definition": "pendapat",
+    "translated": true,
+    "id": 330
+  },
+  {
+    "jmdict_seq": 1375970,
+    "kana": "せいじ",
+    "kanji": "政治",
+    "waller_definition": "politik, pemerintahan",
+    "translated": true,
+    "id": 331
+  },
+  {
+    "jmdict_seq": 1606590,
+    "kana": "わかれる",
+    "kanji": "別れる",
+    "waller_definition": "memisahkan",
+    "translated": true,
+    "id": 332
+  },
+  {
+    "jmdict_seq": 1221250,
+    "kana": "かえり",
+    "kanji": "帰り",
+    "waller_definition": "kembali",
+    "translated": true,
+    "id": 333
+  },
+  {
+    "jmdict_seq": 1251320,
+    "kana": "けいざい",
+    "kanji": "経済",
+    "waller_definition": "keuangan, ekonomi",
+    "translated": true,
+    "id": 334
+  },
+  {
+    "jmdict_seq": 1303770,
+    "kana": "さんぎょう",
+    "kanji": "産業",
+    "waller_definition": "industri",
+    "translated": true,
+    "id": 335
+  },
+  {
+    "jmdict_seq": 1371320,
+    "kana": "すいえい",
+    "kanji": "水泳",
+    "waller_definition": "renang",
+    "translated": true,
+    "id": 336
+  },
+  {
+    "jmdict_seq": 1351430,
+    "kana": "しょうかい",
+    "kanji": "紹介",
+    "waller_definition": "perkenalan",
+    "translated": true,
+    "id": 337
+  },
+  {
+    "jmdict_seq": 1588550,
+    "kana": "うりば",
+    "kanji": "売り場",
+    "waller_definition": "tempat di mana barang-barang dijual",
+    "translated": true,
+    "id": 338
+  },
+  {
+    "jmdict_seq": 1538870,
+    "kana": "ゆにゅう",
+    "kanji": "輸入",
+    "waller_definition": "mengimpor",
+    "translated": true,
+    "id": 339
+  },
+  {
+    "jmdict_seq": 1530970,
+    "kana": "むり",
+    "kanji": "無理",
+    "waller_definition": "mustahil",
+    "translated": true,
+    "id": 340
+  },
+  {
+    "jmdict_seq": 1446760,
+    "kana": "しま",
+    "kanji": "島",
+    "waller_definition": "pulau",
+    "translated": true,
+    "id": 341
+  },
+  {
+    "jmdict_seq": 1558050,
+    "kana": "れきし",
+    "kanji": "歴史",
+    "waller_definition": "sejarah",
+    "translated": true,
+    "id": 342
+  },
+  {
+    "jmdict_seq": 1441870,
+    "kana": "つたえる",
+    "kanji": "伝える",
+    "waller_definition": "melaporkan",
+    "translated": true,
+    "id": 343
+  },
+  {
+    "jmdict_seq": 1414580,
+    "kana": "たいてい",
+    "kanji": "大抵",
+    "waller_definition": "biasanya",
+    "translated": true,
+    "id": 344
+  },
+  {
+    "jmdict_seq": 1310050,
+    "kana": "ゆびわ",
+    "kanji": "指輪",
+    "waller_definition": "cincin jari",
+    "translated": true,
+    "id": 345
+  },
+  {
+    "jmdict_seq": 1225130,
+    "kana": "ぎじゅつ",
+    "kanji": "技術",
+    "waller_definition": "seni, teknologi, keterampilan",
+    "translated": true,
+    "id": 346
+  },
+  {
+    "jmdict_seq": 1282340,
+    "kana": "こうどう",
+    "kanji": "講堂",
+    "waller_definition": "auditorium",
+    "translated": true,
+    "id": 347
+  },
+  {
+    "jmdict_seq": 1381100,
+    "kana": "せいよう",
+    "kanji": "西洋",
+    "waller_definition": "negara-negara barat",
+    "translated": true,
+    "id": 348
+  },
+  {
+    "jmdict_seq": 1509290,
+    "kana": "かべ",
+    "kanji": "壁",
+    "waller_definition": "dinding",
+    "translated": true,
+    "id": 349
+  },
+  {
+    "jmdict_seq": 1315130,
+    "kana": "じ",
+    "kanji": "字",
+    "waller_definition": "karakter",
+    "translated": true,
+    "id": 350
+  },
+  {
+    "jmdict_seq": 1173100,
+    "kana": "くも",
+    "kanji": "雲",
+    "waller_definition": "awan",
+    "translated": true,
+    "id": 351
+  },
+  {
+    "jmdict_seq": 1304510,
+    "kana": "のこる",
+    "kanji": "残る",
+    "waller_definition": "tetap",
+    "translated": true,
+    "id": 352
+  },
+  {
+    "jmdict_seq": 1512220,
+    "kana": "へんじ",
+    "kanji": "返事",
+    "waller_definition": "membalas",
+    "translated": true,
+    "id": 353
+  },
+  {
+    "jmdict_seq": 1483070,
+    "kana": "かれ",
+    "kanji": "彼",
+    "waller_definition": "dia, pacar",
+    "translated": true,
+    "id": 354
+  },
+  {
+    "jmdict_seq": 1408220,
+    "kana": "ふとる",
+    "kanji": "太る",
+    "waller_definition": "menjadi gemuk",
+    "translated": true,
+    "id": 355
+  },
+  {
+    "jmdict_seq": 1593570,
+    "kana": "ごぞんじ",
+    "kanji": "ご存じ",
+    "waller_definition": "mengetahui, kenalan",
+    "translated": true,
+    "id": 356
+  },
+  {
+    "jmdict_seq": 1465850,
+    "kana": "にゅうがく",
+    "kanji": "入学",
+    "waller_definition": "masuk sekolah atau universitas",
+    "translated": true,
+    "id": 357
+  },
+  {
+    "jmdict_seq": 1589030,
+    "kana": "おくりもの",
+    "kanji": "贈り物",
+    "waller_definition": "hadiah",
+    "translated": true,
+    "id": 358
+  },
+  {
+    "jmdict_seq": 1208020,
+    "kana": "われる",
+    "kanji": "割れる",
+    "waller_definition": "istirahat",
+    "translated": true,
+    "id": 359
+  },
+  {
+    "jmdict_seq": 1403040,
+    "kana": "さわぐ",
+    "kanji": "騒ぐ",
+    "waller_definition": "membuat keributan, menjadi bersemangat",
+    "translated": true,
+    "id": 360
+  },
+  {
+    "jmdict_seq": 1510790,
+    "kana": "かわる",
+    "kanji": "変わる",
+    "waller_definition": "berubah",
+    "translated": true,
+    "id": 361
+  },
+  {
+    "jmdict_seq": 1223660,
+    "kana": "おこす",
+    "kanji": "起す",
+    "waller_definition": "bangun",
+    "translated": true,
+    "id": 362
+  },
+  {
+    "jmdict_seq": 1559900,
+    "kana": "れんらく",
+    "kanji": "連絡",
+    "waller_definition": "kontak",
+    "translated": true,
+    "id": 363
+  },
+  {
+    "jmdict_seq": 1401210,
+    "kana": "そうだん",
+    "kanji": "相談",
+    "waller_definition": "berdiskusi",
+    "translated": true,
+    "id": 364
+  },
+  {
+    "jmdict_seq": 1429060,
+    "kana": "しらべる",
+    "kanji": "調べる",
+    "waller_definition": "menyelidiki",
+    "translated": true,
+    "id": 365
+  },
+  {
+    "jmdict_seq": 1213870,
+    "kana": "かんごふ",
+    "kanji": "看護婦",
+    "waller_definition": "perawat wanita",
+    "translated": true,
+    "id": 366
+  },
+  {
+    "jmdict_seq": 1236950,
+    "kana": "きょういく",
+    "kanji": "教育",
+    "waller_definition": "pendidikan",
+    "translated": true,
+    "id": 367
+  },
+  {
+    "jmdict_seq": 1360480,
+    "kana": "こころ",
+    "kanji": "心",
+    "waller_definition": "inti, hati",
+    "translated": true,
+    "id": 368
+  },
+  {
+    "jmdict_seq": 1258710,
+    "kana": "きぬ",
+    "kanji": "絹",
+    "waller_definition": "sutra",
+    "translated": true,
+    "id": 369
+  },
+  {
+    "jmdict_seq": 1550140,
+    "kana": "りゆう",
+    "kanji": "理由",
+    "waller_definition": "alasan",
+    "translated": true,
+    "id": 370
+  },
+  {
+    "jmdict_seq": 1421210,
+    "kana": "じしん",
+    "kanji": "地震",
+    "waller_definition": "gempa bumi",
+    "translated": true,
+    "id": 371
+  },
+  {
+    "jmdict_seq": 1281020,
+    "kana": "かんがえる",
+    "kanji": "考える",
+    "waller_definition": "dipertimbangkan",
+    "translated": true,
+    "id": 372
+  },
+  {
+    "jmdict_seq": 1420160,
+    "kana": "だんせい",
+    "kanji": "男性",
+    "waller_definition": "pria",
+    "translated": true,
+    "id": 373
+  },
+  {
+    "jmdict_seq": 1427360,
+    "kana": "ていねい",
+    "kanji": "丁寧",
+    "waller_definition": "sopan",
+    "translated": true,
+    "id": 374
+  },
+  {
+    "jmdict_seq": 1505190,
+    "kana": "ぶんがく",
+    "kanji": "文学",
+    "waller_definition": "literatur",
+    "translated": true,
+    "id": 375
+  },
+  {
+    "jmdict_seq": 1293990,
+    "kana": "さいしょ",
+    "kanji": "最初",
+    "waller_definition": "permulaan, pertama",
+    "translated": true,
+    "id": 376
+  },
+  {
+    "jmdict_seq": 1267180,
+    "kana": "こしょう",
+    "kanji": "故障",
+    "waller_definition": "mogok",
+    "translated": true,
+    "id": 377
+  },
+  {
+    "jmdict_seq": 1405890,
+    "kana": "そつぎょう",
+    "kanji": "卒業",
+    "waller_definition": "kelulusan",
+    "translated": true,
+    "id": 378
+  },
+  {
+    "jmdict_seq": 1601660,
+    "kana": "ひきだす",
+    "kanji": "引き出す",
+    "waller_definition": "menarik diri",
+    "translated": true,
+    "id": 379
+  },
+  {
+    "jmdict_seq": 1602440,
+    "kana": "ふえる",
+    "kanji": "増える",
+    "waller_definition": "meningkat",
+    "translated": true,
+    "id": 380
+  },
+  {
+    "jmdict_seq": 1596780,
+    "kana": "たいふう",
+    "kanji": "台風",
+    "waller_definition": "topan",
+    "translated": true,
+    "id": 381
+  },
+  {
+    "jmdict_seq": 1279990,
+    "kana": "みなと",
+    "kanji": "港",
+    "waller_definition": "pelabuhan",
+    "translated": true,
+    "id": 382
+  },
+  {
+    "jmdict_seq": 1501660,
+    "kana": "わかす",
+    "kanji": "沸かす",
+    "waller_definition": "mendidih, memanaskan",
+    "translated": true,
+    "id": 383
+  },
+  {
+    "jmdict_seq": 1295070,
+    "kana": "すむ",
+    "kanji": "済む",
+    "waller_definition": "menyelesaikan",
+    "translated": true,
+    "id": 384
+  },
+  {
+    "jmdict_seq": 1314400,
+    "kana": "じむしょ",
+    "kanji": "事務所",
+    "waller_definition": "kantor",
+    "translated": true,
+    "id": 385
+  },
+  {
+    "jmdict_seq": 1169340,
+    "kana": "ひっこす",
+    "kanji": "引っ越す",
+    "waller_definition": "pindah rumah",
+    "translated": true,
+    "id": 386
+  },
+  {
+    "jmdict_seq": 1595270,
+    "kana": "じてん",
+    "kanji": "辞典",
+    "waller_definition": "kamus",
+    "translated": true,
+    "id": 387
+  },
+  {
+    "jmdict_seq": 2005990,
+    "kana": "およぎかた",
+    "kanji": "泳ぎ方",
+    "waller_definition": "cara berenang",
+    "translated": true,
+    "id": 388
+  },
+  {
+    "jmdict_seq": 1533820,
+    "kana": "け",
+    "kanji": "毛",
+    "waller_definition": "rambut atau bulu",
+    "translated": true,
+    "id": 389
+  },
+  {
+    "jmdict_seq": 1362640,
+    "kana": "ふかい",
+    "kanji": "深い",
+    "waller_definition": "dalam",
+    "translated": true,
+    "id": 390
+  },
+  {
+    "jmdict_seq": 1557290,
+    "kana": "れいぼう",
+    "kanji": "冷房",
+    "waller_definition": "AC",
+    "translated": true,
+    "id": 391
+  },
+  {
+    "jmdict_seq": 1153930,
+    "kana": "あんぜん",
+    "kanji": "安全",
+    "waller_definition": "keamanan",
+    "translated": true,
+    "id": 392
+  },
+  {
+    "jmdict_seq": 1222840,
+    "kana": "きせつ",
+    "kanji": "季節",
+    "waller_definition": "musim",
+    "translated": true,
+    "id": 393
+  },
+  {
+    "jmdict_seq": 1274820,
+    "kana": "こうむいん",
+    "kanji": "公務員",
+    "waller_definition": "pekerja pemerintah",
+    "translated": true,
+    "id": 394
+  },
+  {
+    "jmdict_seq": 1252090,
+    "kana": "けいかく",
+    "kanji": "計画",
+    "waller_definition": "merencanakan",
+    "translated": true,
+    "id": 395
+  },
+  {
+    "jmdict_seq": 1621470,
+    "kana": "と",
+    "kanji": "都",
+    "waller_definition": "metropolitan",
+    "translated": true,
+    "id": 396
+  },
+  {
+    "jmdict_seq": 1386460,
+    "kana": "せつめい",
+    "kanji": "説明",
+    "waller_definition": "penjelasan",
+    "translated": true,
+    "id": 397
+  },
+  {
+    "jmdict_seq": 1518070,
+    "kana": "たずねる",
+    "kanji": "訪ねる",
+    "waller_definition": "dikunjungi",
+    "translated": true,
+    "id": 398
+  },
+  {
+    "jmdict_seq": 1340000,
+    "kana": "しゅっぱつ",
+    "kanji": "出発",
+    "waller_definition": "berangkat",
+    "translated": true,
+    "id": 399
+  },
+  {
+    "jmdict_seq": 1182620,
+    "kana": "おく",
+    "kanji": "億",
+    "waller_definition": "seratus juta",
+    "translated": true,
+    "id": 400
+  },
+  {
+    "jmdict_seq": 1383310,
+    "kana": "あかんぼう",
+    "kanji": "赤ん坊",
+    "waller_definition": "Sayang",
+    "translated": true,
+    "id": 401
+  },
+  {
+    "jmdict_seq": 1509430,
+    "kana": "べつ",
+    "kanji": "別",
+    "waller_definition": "berbeda",
+    "translated": true,
+    "id": 402
+  },
+  {
+    "jmdict_seq": 1257330,
+    "kana": "たてる",
+    "kanji": "建てる",
+    "waller_definition": "membangun",
+    "translated": true,
+    "id": 403
+  },
+  {
+    "jmdict_seq": 1272280,
+    "kana": "こうつう",
+    "kanji": "交通",
+    "waller_definition": "lalu lintas, transportasi",
+    "translated": true,
+    "id": 404
+  },
+  {
+    "jmdict_seq": 1238680,
+    "kana": "おどろく",
+    "kanji": "驚く",
+    "waller_definition": "terkejut",
+    "translated": true,
+    "id": 405
+  },
+  {
+    "jmdict_seq": 1501350,
+    "kana": "ふくざつ",
+    "kanji": "複雑",
+    "waller_definition": "kompleksitas, komplikasi",
+    "translated": true,
+    "id": 406
+  },
+  {
+    "jmdict_seq": 1311450,
+    "kana": "いと",
+    "kanji": "糸",
+    "waller_definition": "benang",
+    "translated": true,
+    "id": 407
+  },
+  {
+    "jmdict_seq": 1258570,
+    "kana": "けんきゅうしつ",
+    "kanji": "研究室",
+    "waller_definition": "ruang belajar, laboratorium",
+    "translated": true,
+    "id": 408
+  },
+  {
+    "jmdict_seq": 1346150,
+    "kana": "かつ",
+    "kanji": "勝つ",
+    "waller_definition": "menang",
+    "translated": true,
+    "id": 409
+  },
+  {
+    "jmdict_seq": 1272780,
+    "kana": "ひかり",
+    "kanji": "光",
+    "waller_definition": "lampu",
+    "translated": true,
+    "id": 410
+  },
+  {
+    "jmdict_seq": 1237030,
+    "kana": "きょうかい",
+    "kanji": "教会",
+    "waller_definition": "gereja",
+    "translated": true,
+    "id": 411
+  },
+  {
+    "jmdict_seq": 1567450,
+    "kana": "すり",
+    "kanji": "掏摸",
+    "waller_definition": "pencopet",
+    "translated": true,
+    "id": 412
+  },
+  {
+    "jmdict_seq": 1209650,
+    "kana": "かわく",
+    "kanji": "乾く",
+    "waller_definition": "menjadi kering",
+    "translated": true,
+    "id": 413
+  },
+  {
+    "jmdict_seq": 1315240,
+    "kana": "てら",
+    "kanji": "寺",
+    "waller_definition": "kuil",
+    "translated": true,
+    "id": 414
+  },
+  {
+    "jmdict_seq": 1500800,
+    "kana": "ふくしゅう",
+    "kanji": "復習",
+    "waller_definition": "revisi",
+    "translated": true,
+    "id": 415
+  },
+  {
+    "jmdict_seq": 1328190,
+    "kana": "てつだう",
+    "kanji": "手伝う",
+    "waller_definition": "membantu",
+    "translated": true,
+    "id": 416
+  },
+  {
+    "jmdict_seq": 1499460,
+    "kana": "ぶちょう",
+    "kanji": "部長",
+    "waller_definition": "kepala bagian",
+    "translated": true,
+    "id": 417
+  },
+  {
+    "jmdict_seq": 1348430,
+    "kana": "しょうせつ",
+    "kanji": "小説",
+    "waller_definition": "novel",
+    "translated": true,
+    "id": 418
+  },
+  {
+    "jmdict_seq": 1483540,
+    "kana": "くらべる",
+    "kanji": "比べる",
+    "waller_definition": "membandingkan",
+    "translated": true,
+    "id": 419
+  },
+  {
+    "jmdict_seq": 1485520,
+    "kana": "ひこうじょう",
+    "kanji": "飛行場",
+    "waller_definition": "bandara",
+    "translated": true,
+    "id": 420
+  },
+  {
+    "jmdict_seq": 1294330,
+    "kana": "つま",
+    "kanji": "妻",
+    "waller_definition": "istri (rendah hati).",
+    "translated": true,
+    "id": 421
+  },
+  {
+    "jmdict_seq": 1591430,
+    "kana": "きもち",
+    "kanji": "気持ち",
+    "waller_definition": "perasaan, suasana hati",
+    "translated": true,
+    "id": 422
+  },
+  {
+    "jmdict_seq": 1283500,
+    "kana": "こうこう",
+    "kanji": "高校",
+    "waller_definition": "sekolah menengah atas",
+    "translated": true,
+    "id": 423
+  },
+  {
+    "jmdict_seq": 1228560,
+    "kana": "きゅう",
+    "kanji": "急",
+    "waller_definition": "mendesak, curam",
+    "translated": true,
+    "id": 424
+  },
+  {
+    "jmdict_seq": 1364670,
+    "kana": "じんじゃ",
+    "kanji": "神社",
+    "waller_definition": "kuil Shinto",
+    "translated": true,
+    "id": 425
+  },
+  {
+    "jmdict_seq": 1554820,
+    "kana": "ちから",
+    "kanji": "力",
+    "waller_definition": "kekuatan, kekuatan",
+    "translated": true,
+    "id": 426
+  },
+  {
+    "jmdict_seq": 1523400,
+    "kana": "ほんやく",
+    "kanji": "翻訳",
+    "waller_definition": "terjemahan",
+    "translated": true,
+    "id": 427
+  },
+  {
+    "jmdict_seq": 1394730,
+    "kana": "しかる",
+    "kanji": "然る",
+    "waller_definition": "tertentu",
+    "translated": true,
+    "id": 428
+  },
+  {
+    "jmdict_seq": 1472270,
+    "kana": "はいけん",
+    "kanji": "拝見",
+    "waller_definition": "(rendah hati) untuk melihat",
+    "translated": true,
+    "id": 429
+  },
+  {
+    "jmdict_seq": 1604135,
+    "kana": "おまつり",
+    "kanji": "お祭り",
+    "waller_definition": "festival",
+    "translated": true,
+    "id": 430
+  },
+  {
+    "jmdict_seq": 1546300,
+    "kana": "ようじ",
+    "kanji": "用事",
+    "waller_definition": "hal yang harus dilakukan",
+    "translated": true,
+    "id": 431
+  },
+  {
+    "jmdict_seq": 1221520,
+    "kana": "き",
+    "kanji": "気",
+    "waller_definition": "semangat, suasana hati",
+    "translated": true,
+    "id": 432
+  },
+  {
+    "jmdict_seq": 1521400,
+    "kana": "ぼく",
+    "kanji": "僕",
+    "waller_definition": "Saya (digunakan oleh laki-laki)",
+    "translated": true,
+    "id": 433
+  },
+  {
+    "jmdict_seq": 1228650,
+    "kana": "いそぐ",
+    "kanji": "急ぐ",
+    "waller_definition": "bergegas",
+    "translated": true,
+    "id": 434
+  },
+  {
+    "jmdict_seq": 1390360,
+    "kana": "せんそう",
+    "kanji": "戦争",
+    "waller_definition": "perang",
+    "translated": true,
+    "id": 435
+  },
+  {
+    "jmdict_seq": 1322920,
+    "kana": "しゃちょう",
+    "kanji": "社長",
+    "waller_definition": "presiden perusahaan",
+    "translated": true,
+    "id": 436
+  },
+  {
+    "jmdict_seq": 1329590,
+    "kana": "うける",
+    "kanji": "受ける",
+    "waller_definition": "mengikuti pelajaran atau ujian",
+    "translated": true,
+    "id": 437
+  },
+  {
+    "jmdict_seq": 1228690,
+    "kana": "きゅうこう",
+    "kanji": "急行",
+    "waller_definition": "cepat, ekspres",
+    "translated": true,
+    "id": 438
+  },
+  {
+    "jmdict_seq": 1158210,
+    "kana": "うつる",
+    "kanji": "移る",
+    "waller_definition": "pindah rumah atau pindah",
+    "translated": true,
+    "id": 439
+  },
+  {
+    "jmdict_seq": 1001870,
+    "kana": "おみまい",
+    "kanji": "お見舞い",
+    "waller_definition": "memanggil seseorang yang sakit, bertanya",
+    "translated": true,
+    "id": 440
+  },
+  {
+    "jmdict_seq": 1262530,
+    "kana": "きびしい",
+    "kanji": "厳しい",
+    "waller_definition": "ketat",
+    "translated": true,
+    "id": 441
+  },
+  {
+    "jmdict_seq": 1604350,
+    "kana": "まんなか",
+    "kanji": "真ん中",
+    "waller_definition": "tengah",
+    "translated": true,
+    "id": 442
+  },
+  {
+    "jmdict_seq": 1553130,
+    "kana": "りょかん",
+    "kanji": "旅館",
+    "waller_definition": "hotel Jepang",
+    "translated": true,
+    "id": 443
+  },
+  {
+    "jmdict_seq": 1293640,
+    "kana": "さらいげつ",
+    "kanji": "さ来月",
+    "waller_definition": "bulan berikutnya",
+    "translated": true,
+    "id": 444
+  },
+  {
+    "jmdict_seq": 1349610,
+    "kana": "しょうたい",
+    "kanji": "招待",
+    "waller_definition": "mengundang",
+    "translated": true,
+    "id": 445
+  },
+  {
+    "jmdict_seq": 1291500,
+    "kana": "すな",
+    "kanji": "砂",
+    "waller_definition": "pasir",
+    "translated": true,
+    "id": 446
+  },
+  {
+    "jmdict_seq": 1244310,
+    "kana": "にがい",
+    "kanji": "苦い",
+    "waller_definition": "pahit",
+    "translated": true,
+    "id": 447
+  },
+  {
+    "jmdict_seq": 1257110,
+    "kana": "かたい",
+    "kanji": "硬い",
+    "waller_definition": "keras",
+    "translated": true,
+    "id": 448
+  },
+  {
+    "jmdict_seq": 1195970,
+    "kana": "すぎる",
+    "kanji": "過ぎる",
+    "waller_definition": "melebihi",
+    "translated": true,
+    "id": 449
+  },
+  {
+    "jmdict_seq": 1316300,
+    "kana": "じだい",
+    "kanji": "時代",
+    "waller_definition": "era",
+    "translated": true,
+    "id": 450
+  },
+  {
+    "jmdict_seq": 1198380,
+    "kana": "かいぎしつ",
+    "kanji": "会議室",
+    "waller_definition": "ruang pertemuan",
+    "translated": true,
+    "id": 451
+  },
+  {
+    "jmdict_seq": 1546550,
+    "kana": "は",
+    "kanji": "葉",
+    "waller_definition": "daun",
+    "translated": true,
+    "id": 452
+  },
+  {
+    "jmdict_seq": 1423240,
+    "kana": "きもの",
+    "kanji": "着物",
+    "waller_definition": "kimono",
+    "translated": true,
+    "id": 453
+  },
+  {
+    "jmdict_seq": 1004310,
+    "kana": "こう",
+    "kanji": "斯う",
+    "waller_definition": "lewat sini",
+    "translated": true,
+    "id": 454
+  },
+  {
+    "jmdict_seq": 1483190,
+    "kana": "かなしい",
+    "kanji": "悲しい",
+    "waller_definition": "sedih",
+    "translated": true,
+    "id": 455
+  },
+  {
+    "jmdict_seq": 1245570,
+    "kana": "くうこう",
+    "kanji": "空港",
+    "waller_definition": "bandara",
+    "translated": true,
+    "id": 456
+  },
+  {
+    "jmdict_seq": 1434120,
+    "kana": "つる",
+    "kanji": "釣る",
+    "waller_definition": "memancing",
+    "translated": true,
+    "id": 457
+  },
+  {
+    "jmdict_seq": 1318720,
+    "kana": "じゆう",
+    "kanji": "自由",
+    "waller_definition": "kebebasan",
+    "translated": true,
+    "id": 458
+  },
+  {
+    "jmdict_seq": 1279590,
+    "kana": "こうちょう",
+    "kanji": "校長",
+    "waller_definition": "kepala sekolah",
+    "translated": true,
+    "id": 459
+  },
+  {
+    "jmdict_seq": 1545710,
+    "kana": "ゆれる",
+    "kanji": "揺れる",
+    "waller_definition": "bergoyang, untuk bergoyang",
+    "translated": true,
+    "id": 460
+  },
+  {
+    "jmdict_seq": 1310530,
+    "kana": "えだ",
+    "kanji": "枝",
+    "waller_definition": "cabang, ranting",
+    "translated": true,
+    "id": 461
+  },
+  {
+    "jmdict_seq": 1355850,
+    "kana": "ばしょ",
+    "kanji": "場所",
+    "waller_definition": "lokasi",
+    "translated": true,
+    "id": 462
+  },
+  {
+    "jmdict_seq": 1332570,
+    "kana": "ひろう",
+    "kanji": "拾う",
+    "waller_definition": "mengambil, untuk mengumpulkan",
+    "translated": true,
+    "id": 463
+  },
+  {
+    "jmdict_seq": 1283510,
+    "kana": "こうこうせい",
+    "kanji": "高校生",
+    "waller_definition": "siswa sekolah menengah",
+    "translated": true,
+    "id": 464
+  },
+  {
+    "jmdict_seq": 1201280,
+    "kana": "かいがん",
+    "kanji": "海岸",
+    "waller_definition": "pesisir",
+    "translated": true,
+    "id": 465
+  },
+  {
+    "jmdict_seq": 1172660,
+    "kana": "はこぶ",
+    "kanji": "運ぶ",
+    "waller_definition": "mengangkut",
+    "translated": true,
+    "id": 466
+  },
+  {
+    "jmdict_seq": 1555440,
+    "kana": "はやし",
+    "kanji": "林",
+    "waller_definition": "hutan, ahli kehutanan",
+    "translated": true,
+    "id": 467
+  },
+  {
+    "jmdict_seq": 1444270,
+    "kana": "ぬる",
+    "kanji": "塗る",
+    "waller_definition": "melukis, untuk memplester",
+    "translated": true,
+    "id": 468
+  },
+  {
+    "jmdict_seq": 1408810,
+    "kana": "うつ",
+    "kanji": "打つ",
+    "waller_definition": "memukul",
+    "translated": true,
+    "id": 469
+  },
+  {
+    "jmdict_seq": 1278040,
+    "kana": "こうぎょう",
+    "kanji": "工業",
+    "waller_definition": "industri manufaktur",
+    "translated": true,
+    "id": 470
+  },
+  {
+    "jmdict_seq": 1562850,
+    "kana": "うで",
+    "kanji": "腕",
+    "waller_definition": "lengan",
+    "translated": true,
+    "id": 471
+  },
+  {
+    "jmdict_seq": 1450270,
+    "kana": "ふむ",
+    "kanji": "踏む",
+    "waller_definition": "melangkah",
+    "translated": true,
+    "id": 472
+  },
+  {
+    "jmdict_seq": 1496890,
+    "kana": "ふとん",
+    "kanji": "布団",
+    "waller_definition": "Perlengkapan tidur Jepang, futon",
+    "translated": true,
+    "id": 473
+  },
+  {
+    "jmdict_seq": 1576250,
+    "kana": "いちど",
+    "kanji": "一度",
+    "waller_definition": "sekali",
+    "translated": true,
+    "id": 474
+  },
+  {
+    "jmdict_seq": 1358680,
+    "kana": "しょくりょうひん",
+    "kanji": "食料品",
+    "waller_definition": "bahan makanan",
+    "translated": true,
+    "id": 475
+  },
+  {
+    "jmdict_seq": 1426920,
+    "kana": "ちゅうしゃじょう",
+    "kanji": "駐車場",
+    "waller_definition": "tempat parkir",
+    "translated": true,
+    "id": 476
+  },
+  {
+    "jmdict_seq": 1333560,
+    "kana": "あつめる",
+    "kanji": "集める",
+    "waller_definition": "mengumpulkan sesuatu",
+    "translated": true,
+    "id": 477
+  },
+  {
+    "jmdict_seq": 1426530,
+    "kana": "ちゅうい",
+    "kanji": "注意",
+    "waller_definition": "peringatan",
+    "translated": true,
+    "id": 478
+  },
+  {
+    "jmdict_seq": 1546220,
+    "kana": "ようい",
+    "kanji": "用意",
+    "waller_definition": "persiapan",
+    "translated": true,
+    "id": 479
+  },
+  {
+    "jmdict_seq": 1182710,
+    "kana": "おくじょう",
+    "kanji": "屋上",
+    "waller_definition": "atap",
+    "translated": true,
+    "id": 480
+  },
+  {
+    "jmdict_seq": 1178450,
+    "kana": "えんりょ",
+    "kanji": "遠慮",
+    "waller_definition": "dicadangkan, untuk ditahan",
+    "translated": true,
+    "id": 481
+  },
+  {
+    "jmdict_seq": 1371920,
+    "kana": "すいどう",
+    "kanji": "水道",
+    "waller_definition": "persediaan air",
+    "translated": true,
+    "id": 482
+  },
+  {
+    "jmdict_seq": 1473230,
+    "kana": "ばい",
+    "kanji": "倍",
+    "waller_definition": "dobel",
+    "translated": true,
+    "id": 483
+  },
+  {
+    "jmdict_seq": 1454750,
+    "kana": "とっきゅう",
+    "kanji": "特急",
+    "waller_definition": "kereta ekspres terbatas (lebih cepat dari kereta ekspres)",
+    "translated": true,
+    "id": 484
+  },
+  {
+    "jmdict_seq": 1350600,
+    "kana": "やく",
+    "kanji": "焼く",
+    "waller_definition": "memanggang, memanggang",
+    "translated": true,
+    "id": 485
+  },
+  {
+    "jmdict_seq": 1253190,
+    "kana": "むかえる",
+    "kanji": "迎える",
+    "waller_definition": "pergi keluar untuk bertemu",
+    "translated": true,
+    "id": 486
+  },
+  {
+    "jmdict_seq": 1382440,
+    "kana": "いし",
+    "kanji": "石",
+    "waller_definition": "batu",
+    "translated": true,
+    "id": 487
+  },
+  {
+    "jmdict_seq": 1184160,
+    "kana": "さがる",
+    "kanji": "下る",
+    "waller_definition": "turun, untuk turun",
+    "translated": true,
+    "id": 488
+  },
+  {
+    "jmdict_seq": 1454670,
+    "kana": "とくに",
+    "kanji": "特に",
+    "waller_definition": "khususnya, khususnya",
+    "translated": true,
+    "id": 489
+  },
+  {
+    "jmdict_seq": 1600530,
+    "kana": "のりもの",
+    "kanji": "乗り物",
+    "waller_definition": "kendaraan",
+    "translated": true,
+    "id": 490
+  },
+  {
+    "jmdict_seq": 1543070,
+    "kana": "よしゅう",
+    "kanji": "予習",
+    "waller_definition": "persiapan untuk pelajaran",
+    "translated": true,
+    "id": 491
+  },
+  {
+    "jmdict_seq": 1185930,
+    "kana": "したぎ",
+    "kanji": "下着",
+    "waller_definition": "pakaian dalam",
+    "translated": true,
+    "id": 492
+  },
+  {
+    "jmdict_seq": 1443760,
+    "kana": "でんぽう",
+    "kanji": "電報",
+    "waller_definition": "telegram",
+    "translated": true,
+    "id": 493
+  },
+  {
+    "jmdict_seq": 1419860,
+    "kana": "だんぼう",
+    "kanji": "暖房",
+    "waller_definition": "pemanas",
+    "translated": true,
+    "id": 494
+  },
+  {
+    "jmdict_seq": 1520120,
+    "kana": "ぼうえき",
+    "kanji": "貿易",
+    "waller_definition": "berdagang",
+    "translated": true,
+    "id": 495
+  },
+  {
+    "jmdict_seq": 1592270,
+    "kana": "くび",
+    "kanji": "首",
+    "waller_definition": "leher",
+    "translated": true,
+    "id": 496
+  },
+  {
+    "jmdict_seq": 1226630,
+    "kana": "きゃく",
+    "kanji": "客",
+    "waller_definition": "tamu, pelanggan",
+    "translated": true,
+    "id": 497
+  },
+  {
+    "jmdict_seq": 1604570,
+    "kana": "みつける",
+    "kanji": "見つける",
+    "waller_definition": "menemukan",
+    "translated": true,
+    "id": 498
+  },
+  {
+    "jmdict_seq": 1591420,
+    "kana": "きまる",
+    "kanji": "決る",
+    "waller_definition": "diputuskan",
+    "translated": true,
+    "id": 499
+  },
+  {
+    "jmdict_seq": 1164010,
+    "kana": "いっしょうけんめい",
+    "kanji": "一生懸命",
+    "waller_definition": "dengan usaha sekuat tenaga",
+    "translated": true,
+    "id": 500
+  },
+  {
+    "jmdict_seq": 1497190,
+    "kana": "ふつう",
+    "kanji": "普通",
+    "waller_definition": "biasanya, atau kereta yang berhenti di setiap stasiun",
+    "translated": true,
+    "id": 501
+  },
+  {
+    "jmdict_seq": 1593480,
+    "kana": "こわい",
+    "kanji": "怖い",
+    "waller_definition": "menakutkan",
+    "translated": true,
+    "id": 502
+  },
+  {
+    "jmdict_seq": 1289520,
+    "kana": "こんや",
+    "kanji": "今夜",
+    "waller_definition": "malam ini",
+    "translated": true,
+    "id": 503
+  },
+  {
+    "jmdict_seq": 1526920,
+    "kana": "まんが",
+    "kanji": "漫画",
+    "waller_definition": "komik",
+    "translated": true,
+    "id": 504
+  },
+  {
+    "jmdict_seq": 1538820,
+    "kana": "ゆしゅつ",
+    "kanji": "輸出",
+    "waller_definition": "mengekspor",
+    "translated": true,
+    "id": 505
+  },
+  {
+    "jmdict_seq": 1215810,
+    "kana": "かんけい",
+    "kanji": "関係",
+    "waller_definition": "hubungan",
+    "translated": true,
+    "id": 506
+  },
+  {
+    "jmdict_seq": 1559290,
+    "kana": "つれる",
+    "kanji": "連れる",
+    "waller_definition": "memimpin",
+    "translated": true,
+    "id": 507
+  },
+  {
+    "jmdict_seq": 1373860,
+    "kana": "せかい",
+    "kanji": "世界",
+    "waller_definition": "dunia",
+    "translated": true,
+    "id": 508
+  },
+  {
+    "jmdict_seq": 1382250,
+    "kana": "せき",
+    "kanji": "席",
+    "waller_definition": "kursi",
+    "translated": true,
+    "id": 509
+  },
+  {
+    "jmdict_seq": 1405800,
+    "kana": "つづける",
+    "kanji": "続ける",
+    "waller_definition": "melanjutkan",
+    "translated": true,
+    "id": 510
+  },
+  {
+    "jmdict_seq": 1270810,
+    "kana": "おれい",
+    "kanji": "お礼",
+    "waller_definition": "ungkapan rasa terima kasih",
+    "translated": true,
+    "id": 511
+  },
+  {
+    "jmdict_seq": 1282490,
+    "kana": "こうがい",
+    "kanji": "郊外",
+    "waller_definition": "pinggiran kota",
+    "translated": true,
+    "id": 512
+  },
+  {
+    "jmdict_seq": 1600280,
+    "kana": "のど",
+    "kanji": "喉",
+    "waller_definition": "tenggorokan",
+    "translated": true,
+    "id": 513
+  },
+  {
+    "jmdict_seq": 1005180,
+    "kana": "さっき",
+    "kanji": "先",
+    "waller_definition": "beberapa waktu lalu",
+    "translated": true,
+    "id": 514
+  },
+  {
+    "jmdict_seq": 1257040,
+    "kana": "けんか",
+    "kanji": "喧嘩",
+    "waller_definition": "bertengkar",
+    "translated": true,
+    "id": 515
+  },
+  {
+    "jmdict_seq": 1448440,
+    "kana": "ぬすむ",
+    "kanji": "盗む",
+    "waller_definition": "mencuri",
+    "translated": true,
+    "id": 516
+  },
+  {
+    "jmdict_seq": 1202440,
+    "kana": "ひらく",
+    "kanji": "開く",
+    "waller_definition": "membuka suatu acara",
+    "translated": true,
+    "id": 517
+  },
+  {
+    "jmdict_seq": 1252390,
+    "kana": "けいさつ",
+    "kanji": "警察",
+    "waller_definition": "POLISI",
+    "translated": true,
+    "id": 518
+  },
+  {
+    "jmdict_seq": 1600470,
+    "kana": "のりかえる",
+    "kanji": "乗り換える",
+    "waller_definition": "berpindah antara bus atau kereta api",
+    "translated": true,
+    "id": 519
+  },
+  {
+    "jmdict_seq": 1247260,
+    "kana": "くん",
+    "kanji": "君",
+    "waller_definition": "akhiran untuk laki-laki muda yang familiar",
+    "translated": true,
+    "id": 520
+  },
+  {
+    "jmdict_seq": 1305700,
+    "kana": "うかがう",
+    "kanji": "伺う",
+    "waller_definition": "dikunjungi",
+    "translated": true,
+    "id": 521
+  },
+  {
+    "jmdict_seq": 1426290,
+    "kana": "ひるやすみ",
+    "kanji": "昼休み",
+    "waller_definition": "istirahat siang",
+    "translated": true,
+    "id": 522
+  }
+]
